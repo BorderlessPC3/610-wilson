@@ -1,0 +1,142 @@
+import {
+  User,
+  createUserWithEmailAndPassword,
+  onAuthStateChanged,
+  sendPasswordResetEmail,
+  signInWithEmailAndPassword,
+  signOut,
+  updateProfile,
+} from "firebase/auth";
+import {
+  doc,
+  getDoc,
+  setDoc,
+} from "firebase/firestore";
+import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { auth, db } from "./firebase";
+
+export type EntitlementInfo = {
+  premium: boolean;
+  oneShotSessionIds: string[];
+  source: "seed" | "firestore" | "none";
+};
+
+type AuthContextValue = {
+  user: User | null;
+  loading: boolean;
+  isAdmin: boolean;
+  entitlement: EntitlementInfo;
+  refreshEntitlement: () => Promise<void>;
+  register: (email: string, password: string, name: string) => Promise<void>;
+  login: (email: string, password: string) => Promise<void>;
+  logout: () => Promise<void>;
+  resetPassword: (email: string) => Promise<void>;
+};
+
+const AuthContext = createContext<AuthContextValue | null>(null);
+
+const DEMO_EMAIL = (import.meta.env.VITE_DEMO_EMAIL ?? "demo@quizintelligence.app").toLowerCase();
+const ADMIN_EMAIL = (import.meta.env.VITE_ADMIN_EMAIL ?? "admin@quizintelligence.app").toLowerCase();
+
+async function loadEntitlement(user: User): Promise<EntitlementInfo> {
+  if (user.email?.toLowerCase() === DEMO_EMAIL) {
+    return { premium: true, oneShotSessionIds: [], source: "seed" };
+  }
+  try {
+    const snap = await getDoc(doc(db, "entitlements", user.uid));
+    if (snap.exists()) {
+      const data = snap.data() as {
+        premiumActive?: boolean;
+        oneShotSessionIds?: string[];
+      };
+      return {
+        premium: Boolean(data.premiumActive),
+        oneShotSessionIds: data.oneShotSessionIds ?? [],
+        source: "firestore",
+      };
+    }
+  } catch {
+    // rules may deny; treat as free
+  }
+  return { premium: false, oneShotSessionIds: [], source: "none" };
+}
+
+export function AuthProvider({ children }: { children: React.ReactNode }) {
+  const [user, setUser] = useState<User | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [entitlement, setEntitlement] = useState<EntitlementInfo>({
+    premium: false,
+    oneShotSessionIds: [],
+    source: "none",
+  });
+
+  const refreshEntitlement = async () => {
+    if (!auth.currentUser) {
+      setEntitlement({ premium: false, oneShotSessionIds: [], source: "none" });
+      return;
+    }
+    setEntitlement(await loadEntitlement(auth.currentUser));
+  };
+
+  useEffect(() => {
+    return onAuthStateChanged(auth, async (u) => {
+      setUser(u);
+      if (u) {
+        const token = await u.getIdTokenResult();
+        const emailAdmin = u.email?.toLowerCase() === ADMIN_EMAIL;
+        setIsAdmin(token.claims.admin === true || emailAdmin);
+        setEntitlement(await loadEntitlement(u));
+      } else {
+        setIsAdmin(false);
+        setEntitlement({ premium: false, oneShotSessionIds: [], source: "none" });
+      }
+      setLoading(false);
+    });
+  }, []);
+
+  const value = useMemo<AuthContextValue>(
+    () => ({
+      user,
+      loading,
+      isAdmin,
+      entitlement,
+      refreshEntitlement,
+      async register(email, password, name) {
+        const cred = await createUserWithEmailAndPassword(auth, email, password);
+        await updateProfile(cred.user, { displayName: name });
+        await setDoc(doc(db, "users", cred.user.uid), {
+          email,
+          displayName: name,
+          createdAt: new Date().toISOString(),
+          role: "user",
+        });
+      },
+      async login(email, password) {
+        await signInWithEmailAndPassword(auth, email, password);
+      },
+      async logout() {
+        await signOut(auth);
+      },
+      async resetPassword(email) {
+        await sendPasswordResetEmail(auth, email);
+      },
+    }),
+    [user, loading, isAdmin, entitlement],
+  );
+
+  return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
+}
+
+export function useAuth() {
+  const ctx = useContext(AuthContext);
+  if (!ctx) throw new Error("useAuth outside provider");
+  return ctx;
+}
+
+export function canAccessReport(
+  entitlement: EntitlementInfo,
+  sessionId: string,
+): boolean {
+  return entitlement.premium || entitlement.oneShotSessionIds.includes(sessionId);
+}

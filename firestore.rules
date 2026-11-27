@@ -1,0 +1,127 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function isAdmin() {
+      return signedIn() && request.auth.token.admin == true;
+    }
+    function hasPremium() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/entitlements/$(request.auth.uid))
+        && get(/databases/$(database)/documents/entitlements/$(request.auth.uid)).data.premiumActive == true;
+    }
+    function hasOneShot(sessionId) {
+      return signedIn()
+        && exists(/databases/$(database)/documents/entitlements/$(request.auth.uid))
+        && sessionId in get(/databases/$(database)/documents/entitlements/$(request.auth.uid)).data.oneShotSessionIds;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['email', 'displayName', 'createdAt', 'role'])
+        && request.resource.data.role == 'user';
+      allow update: if isOwner(uid)
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']);
+    }
+
+    match /categories/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /questionsPublic/{id} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+
+    match /questionsPrivate/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    match /quizSessions/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow write: if false;
+    }
+
+    match /sessionResultsPrivate/{id} {
+      allow read: if signedIn()
+        && resource.data.userId == request.auth.uid
+        && (hasPremium() || hasOneShot(id));
+      allow write: if false;
+    }
+
+    match /reportsPrivate/{id} {
+      allow read: if signedIn()
+        && resource.data.userId == request.auth.uid
+        && (hasPremium() || hasOneShot(resource.data.sessionId));
+      allow write: if false;
+    }
+
+    match /categoryProgressPrivate/{uid} {
+      allow read: if isOwner(uid) && hasPremium();
+      allow write: if false;
+    }
+
+    match /generalProgressPrivate/{uid} {
+      allow read: if isOwner(uid) && hasPremium();
+      allow write: if false;
+    }
+
+    match /products/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /entitlements/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if false;
+    }
+
+    match /orders/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow write: if false;
+    }
+
+    match /subscriptions/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if false;
+    }
+
+    match /paymentEvents/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    match /questionReports/{id} {
+      allow create: if signedIn();
+      allow read: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
+
+    match /appConfig/{id} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /auditLogs/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    match /aiUsage/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+  }
+}

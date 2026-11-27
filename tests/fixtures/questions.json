@@ -1,0 +1,5948 @@
+{
+  "meta": {
+    "count": 180,
+    "status": "editorial-demo"
+  },
+  "questions": [
+    {
+      "id": "q_history_01",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta História #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre História #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre História #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre História #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para História #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d98f96cd55e8dab7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_02",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre História #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre História #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre História #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta História #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para História #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "fc666c03c312f4fe",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_03",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre História #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre História #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta História #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre História #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para História #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "b62d5b321f14ed52",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_04",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre História #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta História #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre História #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre História #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para História #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f83cb8476ee40def",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_05",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta História #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre História #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre História #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre História #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para História #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "bbde25486d2e04d2",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_06",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre História #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre História #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre História #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta História #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para História #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7ed5e7b5d51f3dbe",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_07",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre História #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre História #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta História #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre História #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para História #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "512fba6b6754cb2c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_08",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre História #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta História #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre História #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre História #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para História #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1fb42e4869508448",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_09",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta História #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre História #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre História #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre História #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para História #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e943c57d978e4c49",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_history_10",
+      "version": 1,
+      "categoryId": "history",
+      "subcategoryId": "history-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em História, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre História #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre História #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre História #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta História #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para História #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "83ba307a4b3994e3",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_01",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Geografia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Geografia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Geografia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Geografia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Geografia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8ca0a7ee934f4de9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_02",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Geografia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Geografia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Geografia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Geografia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Geografia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "2db71d8f68dff6dd",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_03",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Geografia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Geografia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Geografia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Geografia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Geografia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "972576e7d7235c4b",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_04",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Geografia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Geografia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Geografia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Geografia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Geografia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "4f582c7bc97889a6",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_05",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Geografia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Geografia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Geografia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Geografia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Geografia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "034de385cddd10e9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_06",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Geografia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Geografia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Geografia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Geografia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Geografia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "3de97b3ce50ec0ec",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_07",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Geografia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Geografia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Geografia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Geografia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Geografia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f035a07bbe8da39e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_08",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Geografia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Geografia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Geografia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Geografia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Geografia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1cc53b46082d2a8d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_09",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Geografia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Geografia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Geografia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Geografia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Geografia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0b27042397e276a0",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_geography_10",
+      "version": 1,
+      "categoryId": "geography",
+      "subcategoryId": "geography-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Geografia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Geografia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Geografia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Geografia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Geografia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Geografia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "147a370cfc030447",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_01",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Ciência #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Ciência #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Ciência #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Ciência #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Ciência #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8c66dd161fbfeba6",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_02",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Ciência #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Ciência #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Ciência #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Ciência #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Ciência #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "767fb45c6f0bee93",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_03",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Ciência #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Ciência #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Ciência #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Ciência #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Ciência #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a057551354412604",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_04",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Ciência #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Ciência #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Ciência #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Ciência #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Ciência #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "068f64f2c939dffc",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_05",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Ciência #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Ciência #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Ciência #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Ciência #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Ciência #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "dd518f6e4c900b8b",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_06",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Ciência #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Ciência #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Ciência #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Ciência #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Ciência #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cc620f3588da0bbc",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_07",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Ciência #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Ciência #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Ciência #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Ciência #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Ciência #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "11b06b94c347138f",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_08",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Ciência #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Ciência #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Ciência #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Ciência #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Ciência #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a20fff6994a7d0c2",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_09",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Ciência #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Ciência #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Ciência #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Ciência #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Ciência #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d09acf004db8e54d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_science_10",
+      "version": 1,
+      "categoryId": "science",
+      "subcategoryId": "science-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Ciência, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Ciência #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Ciência #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Ciência #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Ciência #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Ciência #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "85af85059f27c98e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_01",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Biologia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Biologia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Biologia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Biologia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Biologia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "86cf905cce3884b6",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_02",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Biologia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Biologia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Biologia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Biologia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Biologia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "324219ef0c9c3ea9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_03",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Biologia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Biologia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Biologia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Biologia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Biologia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "c9d76a48665b8a44",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_04",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Biologia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Biologia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Biologia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Biologia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Biologia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "dab5282a9ec76903",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_05",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Biologia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Biologia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Biologia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Biologia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Biologia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e997e60b8a14c2f4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_06",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Biologia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Biologia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Biologia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Biologia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Biologia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "4b365fa6ad2b75b3",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_07",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Biologia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Biologia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Biologia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Biologia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Biologia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7f7fa25fb6537d4d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_08",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Biologia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Biologia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Biologia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Biologia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Biologia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8cb488b979135691",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_09",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Biologia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Biologia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Biologia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Biologia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Biologia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cd50e3eaadd9c0bb",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_biology_10",
+      "version": 1,
+      "categoryId": "biology",
+      "subcategoryId": "biology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Biologia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Biologia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Biologia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Biologia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Biologia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Biologia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "b2d76d559e575c7a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_01",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Física #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Física #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Física #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Física #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Física #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "918be725ad3ba98e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_02",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Física #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Física #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Física #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Física #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Física #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "48959b755445eb7a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_03",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Física #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Física #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Física #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Física #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Física #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "4653abba29780ac7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_04",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Física #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Física #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Física #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Física #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Física #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d0eb7edb7fbf30b9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_05",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Física #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Física #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Física #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Física #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Física #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f17bf43662c4c9f9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_06",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Física #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Física #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Física #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Física #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Física #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "26280e3167eaf3b1",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_07",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Física #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Física #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Física #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Física #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Física #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "b30aac715d98cc3d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_08",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Física #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Física #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Física #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Física #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Física #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0d5cc5a4921c19ec",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_09",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Física #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Física #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Física #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Física #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Física #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0a5aa19f9e22b2af",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_physics_10",
+      "version": 1,
+      "categoryId": "physics",
+      "subcategoryId": "physics-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Física, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Física #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Física #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Física #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Física #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Física #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1282614ffe93deaa",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_01",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Química #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Química #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Química #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Química #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Química #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "6393bd84aa153f18",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_02",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Química #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Química #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Química #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Química #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Química #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "596455a5f6c683cb",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_03",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Química #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Química #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Química #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Química #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Química #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8da35e79938c6876",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_04",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Química #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Química #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Química #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Química #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Química #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "052b7949ba0dd1c7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_05",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Química #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Química #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Química #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Química #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Química #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "de9a627997f71b4e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_06",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Química #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Química #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Química #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Química #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Química #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a69200cdc3163120",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_07",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Química #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Química #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Química #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Química #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Química #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "b5ac7896ca25278d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_08",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Química #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Química #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Química #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Química #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Química #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1a7db017566ca498",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_09",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Química #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Química #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Química #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Química #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Química #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e8893b25804b28f4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_chemistry_10",
+      "version": 1,
+      "categoryId": "chemistry",
+      "subcategoryId": "chemistry-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Química, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Química #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Química #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Química #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Química #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Química #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "91023e8d443bf7a9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_01",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Matemática #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Matemática #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Matemática #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Matemática #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Matemática #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cbb62175207f71b5",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_02",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Matemática #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Matemática #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Matemática #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Matemática #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Matemática #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "04fa7eb7dfd930c7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_03",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Matemática #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Matemática #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Matemática #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Matemática #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Matemática #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "94c0277e0416032d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_04",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Matemática #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Matemática #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Matemática #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Matemática #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Matemática #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f693fe96a39b5196",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_05",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Matemática #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Matemática #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Matemática #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Matemática #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Matemática #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7cd7979151d0a17c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_06",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Matemática #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Matemática #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Matemática #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Matemática #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Matemática #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "24cf6abff333c9d1",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_07",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Matemática #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Matemática #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Matemática #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Matemática #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Matemática #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1686866fd37bf454",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_08",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Matemática #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Matemática #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Matemática #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Matemática #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Matemática #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a89ae05adf8dd100",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_09",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Matemática #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Matemática #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Matemática #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Matemática #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Matemática #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "6507a9e7b256aa3f",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_math_10",
+      "version": 1,
+      "categoryId": "math",
+      "subcategoryId": "math-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Matemática, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Matemática #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Matemática #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Matemática #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Matemática #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Matemática #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "af2de852ab97b251",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_01",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Tecnologia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Tecnologia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Tecnologia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Tecnologia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Tecnologia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "826457ed52b5cbac",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_02",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Tecnologia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Tecnologia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Tecnologia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Tecnologia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Tecnologia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f64fe0d6129b231f",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_03",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Tecnologia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Tecnologia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Tecnologia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Tecnologia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Tecnologia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f193316608d79932",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_04",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Tecnologia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Tecnologia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Tecnologia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Tecnologia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Tecnologia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "af452a300d868ef4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_05",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Tecnologia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Tecnologia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Tecnologia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Tecnologia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Tecnologia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e4b3c8c8dd8ecfaf",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_06",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Tecnologia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Tecnologia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Tecnologia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Tecnologia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Tecnologia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e0782ba9241493fa",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_07",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Tecnologia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Tecnologia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Tecnologia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Tecnologia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Tecnologia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "760ca499fb5529ea",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_08",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Tecnologia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Tecnologia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Tecnologia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Tecnologia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Tecnologia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1844659e8ddaa064",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_09",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Tecnologia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Tecnologia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Tecnologia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Tecnologia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Tecnologia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "5ee7b4c72bde5a30",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_technology_10",
+      "version": 1,
+      "categoryId": "technology",
+      "subcategoryId": "technology-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Tecnologia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Tecnologia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Tecnologia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Tecnologia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Tecnologia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Tecnologia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "9509845bfff59933",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_01",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Literatura #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Literatura #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Literatura #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Literatura #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Literatura #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "ae970499d243150b",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_02",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Literatura #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Literatura #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Literatura #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Literatura #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Literatura #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "bd686bdf4d994510",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_03",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Literatura #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Literatura #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Literatura #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Literatura #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Literatura #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8e46d607a5c8f49a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_04",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Literatura #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Literatura #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Literatura #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Literatura #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Literatura #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e6f0896e4ded7f94",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_05",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Literatura #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Literatura #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Literatura #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Literatura #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Literatura #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "c388868b18a9d473",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_06",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Literatura #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Literatura #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Literatura #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Literatura #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Literatura #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "9e41079e8dadb7f7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_07",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Literatura #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Literatura #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Literatura #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Literatura #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Literatura #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "66d9d8ebcf45b071",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_08",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Literatura #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Literatura #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Literatura #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Literatura #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Literatura #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d071fea0f7d47b4c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_09",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Literatura #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Literatura #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Literatura #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Literatura #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Literatura #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0d31031ad52a6bda",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_literature_10",
+      "version": 1,
+      "categoryId": "literature",
+      "subcategoryId": "literature-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Literatura, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Literatura #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Literatura #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Literatura #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Literatura #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Literatura #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "49afafe81a912a24",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_01",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Filosofia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Filosofia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Filosofia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Filosofia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Filosofia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "ced510f3a11e3d07",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_02",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Filosofia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Filosofia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Filosofia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Filosofia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Filosofia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "6f42f159a7c0ea08",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_03",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Filosofia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Filosofia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Filosofia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Filosofia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Filosofia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a215199a800ffcd4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_04",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Filosofia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Filosofia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Filosofia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Filosofia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Filosofia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8ab812f6149a2b08",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_05",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Filosofia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Filosofia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Filosofia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Filosofia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Filosofia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8eccb2a68ef74dab",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_06",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Filosofia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Filosofia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Filosofia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Filosofia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Filosofia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "40c397f6b0ab9044",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_07",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Filosofia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Filosofia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Filosofia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Filosofia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Filosofia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "22364b606adcc591",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_08",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Filosofia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Filosofia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Filosofia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Filosofia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Filosofia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1fdda9bdf94be659",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_09",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Filosofia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Filosofia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Filosofia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Filosofia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Filosofia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "945d49f5f80bf5ae",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_philosophy_10",
+      "version": 1,
+      "categoryId": "philosophy",
+      "subcategoryId": "philosophy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Filosofia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Filosofia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Filosofia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Filosofia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Filosofia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Filosofia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "40dccab9c897989e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_01",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Artes #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Artes #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Artes #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Artes #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Artes #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "ec513c9a5f40aec8",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_02",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Artes #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Artes #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Artes #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Artes #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Artes #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "69db11b1a0d4a149",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_03",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Artes #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Artes #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Artes #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Artes #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Artes #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "880a0732a1ff7c54",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_04",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Artes #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Artes #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Artes #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Artes #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Artes #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "27d51e5a295bd6ad",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_05",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Artes #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Artes #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Artes #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Artes #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Artes #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "53d66265425c4ca3",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_06",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Artes #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Artes #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Artes #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Artes #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Artes #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "3b9840a6acd15832",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_07",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Artes #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Artes #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Artes #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Artes #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Artes #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "266ff88f369fa7c6",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_08",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Artes #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Artes #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Artes #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Artes #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Artes #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "4ddf641e5e20d163",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_09",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Artes #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Artes #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Artes #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Artes #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Artes #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "113f9c1f908a21d9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_arts_10",
+      "version": 1,
+      "categoryId": "arts",
+      "subcategoryId": "arts-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Artes, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Artes #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Artes #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Artes #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Artes #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Artes #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a58fce6d86a1af68",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_01",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Música #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Música #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Música #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Música #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Música #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "5df0bc81b834d9c5",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_02",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Música #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Música #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Música #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Música #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Música #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0dd8ff2da69c7215",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_03",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Música #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Música #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Música #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Música #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Música #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "bdc17b807a440fa9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_04",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Música #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Música #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Música #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Música #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Música #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cd13dde4faeb3d45",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_05",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Música #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Música #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Música #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Música #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Música #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "40accb6a5b89eb39",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_06",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Música #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Música #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Música #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Música #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Música #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "8656a7d9c4d9f4b5",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_07",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Música #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Música #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Música #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Música #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Música #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "aaaca8a81964af89",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_08",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Música #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Música #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Música #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Música #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Música #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "bdad9dfd44b57c02",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_09",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Música #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Música #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Música #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Música #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Música #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "37c86a44b2528f95",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_music_10",
+      "version": 1,
+      "categoryId": "music",
+      "subcategoryId": "music-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Música, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Música #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Música #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Música #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Música #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Música #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1a8385f52b1d4af1",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_01",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cinema #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cinema #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cinema #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cinema #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cinema #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e0700e84273cc940",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_02",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cinema #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cinema #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cinema #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cinema #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cinema #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "5ecb395d1a816635",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_03",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Cinema #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Cinema #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Cinema #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Cinema #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Cinema #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "3658f64760b19536",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_04",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Cinema #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Cinema #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Cinema #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Cinema #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Cinema #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "5f5397a640375286",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_05",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cinema #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cinema #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cinema #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cinema #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cinema #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "11af9038e2d35985",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_06",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cinema #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cinema #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cinema #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cinema #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cinema #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e500abc39b18f347",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_07",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Cinema #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Cinema #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Cinema #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Cinema #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Cinema #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "c7345c3a8af6659c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_08",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Cinema #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Cinema #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Cinema #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Cinema #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Cinema #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f5d6ef6e5140f89d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_09",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cinema #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cinema #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cinema #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cinema #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cinema #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "feeb75f3cf598007",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_cinema_10",
+      "version": 1,
+      "categoryId": "cinema",
+      "subcategoryId": "cinema-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cinema, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cinema #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cinema #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cinema #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cinema #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cinema #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "6813cb4e2311d373",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_01",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Esportes #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Esportes #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Esportes #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Esportes #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Esportes #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "68e05bdfc0299554",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_02",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Esportes #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Esportes #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Esportes #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Esportes #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Esportes #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "566e03274bf37b7f",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_03",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Esportes #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Esportes #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Esportes #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Esportes #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Esportes #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "97196e382a5eec90",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_04",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Esportes #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Esportes #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Esportes #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Esportes #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Esportes #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a1667f6d54430f6b",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_05",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Esportes #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Esportes #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Esportes #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Esportes #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Esportes #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7d692fc60f7c7e1e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_06",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Esportes #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Esportes #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Esportes #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Esportes #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Esportes #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0effc1b096ed229d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_07",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Esportes #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Esportes #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Esportes #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Esportes #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Esportes #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "9b209c1e074d5eb8",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_08",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Esportes #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Esportes #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Esportes #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Esportes #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Esportes #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cfff67fa78bc1955",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_09",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Esportes #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Esportes #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Esportes #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Esportes #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Esportes #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "86457e856f0c37b9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_sports_10",
+      "version": 1,
+      "categoryId": "sports",
+      "subcategoryId": "sports-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Esportes, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Esportes #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Esportes #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Esportes #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Esportes #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Esportes #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "cea7b2161a5918ca",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_01",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Astronomia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Astronomia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Astronomia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Astronomia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Astronomia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d37d5f0c6ae989e7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_02",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Astronomia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Astronomia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Astronomia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Astronomia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Astronomia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d096a0974ac7d471",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_03",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Astronomia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Astronomia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Astronomia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Astronomia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Astronomia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "76c0b443ce4fed1c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_04",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Astronomia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Astronomia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Astronomia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Astronomia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Astronomia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "75da58bd2fc71b62",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_05",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Astronomia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Astronomia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Astronomia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Astronomia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Astronomia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "683b4cf25b172e1b",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_06",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Astronomia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Astronomia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Astronomia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Astronomia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Astronomia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "3a3feda4b701e7cb",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_07",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Astronomia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Astronomia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Astronomia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Astronomia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Astronomia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d92db15c74130bff",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_08",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Astronomia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Astronomia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Astronomia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Astronomia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Astronomia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "b8a8fb6c320f559d",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_09",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Astronomia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Astronomia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Astronomia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Astronomia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Astronomia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "4d376fb5884157e0",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_astronomy_10",
+      "version": 1,
+      "categoryId": "astronomy",
+      "subcategoryId": "astronomy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Astronomia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Astronomia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Astronomia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Astronomia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Astronomia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Astronomia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7f8dcca8ed32dc92",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_01",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Economia #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Economia #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Economia #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Economia #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Economia #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7fe518676464993c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_02",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Economia #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Economia #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Economia #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Economia #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Economia #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "2e418d43d3c9b7f6",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_03",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Economia #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Economia #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Economia #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Economia #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Economia #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "270ec5b1621c2b95",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_04",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Economia #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Economia #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Economia #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Economia #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Economia #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0d8b858bdc390af4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_05",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Economia #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Economia #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Economia #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Economia #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Economia #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "971a17b0fd32a67c",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_06",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Economia #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Economia #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Economia #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Economia #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Economia #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "394c42c94f4c8a1e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_07",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Economia #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Economia #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Economia #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Economia #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Economia #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "e843208bf6e7c61f",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_08",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Economia #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Economia #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Economia #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Economia #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Economia #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a5c3dbcada6bf6b4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_09",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Economia #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Economia #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Economia #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Economia #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Economia #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "3e5ec50b0b857782",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_economy_10",
+      "version": 1,
+      "categoryId": "economy",
+      "subcategoryId": "economy-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Economia, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Economia #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Economia #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Economia #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Economia #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Economia #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "427bd6bd344c468a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_01",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cultura geral #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cultura geral #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cultura geral #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cultura geral #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cultura geral #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f30d0e00f3d96b9a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_02",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cultura geral #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cultura geral #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cultura geral #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cultura geral #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cultura geral #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7a5c37b92be141d4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_03",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Cultura geral #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Cultura geral #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Cultura geral #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Cultura geral #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Cultura geral #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "5f179e22750d6f9a",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_04",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Cultura geral #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Cultura geral #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Cultura geral #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Cultura geral #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Cultura geral #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "a66da8e0bc77b2b5",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_05",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cultura geral #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cultura geral #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cultura geral #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cultura geral #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cultura geral #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "900db9e79eff7fcc",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_06",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cultura geral #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cultura geral #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cultura geral #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cultura geral #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cultura geral #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "9c7c36aa248782fd",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_07",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Cultura geral #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Cultura geral #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Cultura geral #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Cultura geral #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Cultura geral #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "89fd2f735769d899",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_08",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Cultura geral #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Cultura geral #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Cultura geral #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Cultura geral #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Cultura geral #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "200912719f5be8a4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_09",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Cultura geral #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Cultura geral #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Cultura geral #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Cultura geral #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Cultura geral #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "2de7509edec540de",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_general_10",
+      "version": 1,
+      "categoryId": "general",
+      "subcategoryId": "general-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Cultura geral, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Cultura geral #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Cultura geral #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Cultura geral #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Cultura geral #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Cultura geral #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "0d2af45b4097b1e5",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_01",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Atualidades #1"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Atualidades #1"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Atualidades #1"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Atualidades #1"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Atualidades #1: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "1dbefca9cbca2ef8",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_02",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Atualidades #2"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Atualidades #2"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Atualidades #2"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Atualidades #2"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Atualidades #2: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "f0b9c28459192ef7",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_03",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #3?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Atualidades #3"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Atualidades #3"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Atualidades #3"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Atualidades #3"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Atualidades #3: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "393ffe65a852ec57",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_04",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Atualidades #4"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Atualidades #4"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Atualidades #4"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Atualidades #4"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Atualidades #4: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7c044df128152f22",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_05",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #5?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Atualidades #5"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Atualidades #5"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Atualidades #5"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Atualidades #5"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Atualidades #5: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "fac772cab54b1aa4",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_06",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #6?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Atualidades #6"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Atualidades #6"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Atualidades #6"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Atualidades #6"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Atualidades #6: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "71e0a71eb6ff95a9",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_07",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #7?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta B sobre Atualidades #7"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta C sobre Atualidades #7"
+        },
+        {
+          "id": "c",
+          "text": "Resposta correta Atualidades #7"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta A sobre Atualidades #7"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Explicação editorial-demo para Atualidades #7: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "35f30f7bea7e0383",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_08",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "medium",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta C sobre Atualidades #8"
+        },
+        {
+          "id": "b",
+          "text": "Resposta correta Atualidades #8"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta A sobre Atualidades #8"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta B sobre Atualidades #8"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Explicação editorial-demo para Atualidades #8: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "7914e9b5a5937606",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_09",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "hard",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #9?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Resposta correta Atualidades #9"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta A sobre Atualidades #9"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta B sobre Atualidades #9"
+        },
+        {
+          "id": "d",
+          "text": "Afirmação incorreta C sobre Atualidades #9"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Explicação editorial-demo para Atualidades #9: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "d7c009f8ea75ce2e",
+      "status": "editorial-demo"
+    },
+    {
+      "id": "q_current_10",
+      "version": 1,
+      "categoryId": "current",
+      "subcategoryId": "current-core",
+      "language": "pt-BR",
+      "difficulty": "easy",
+      "question": "Em Atualidades, qual afirmação melhor descreve o conceito demonstrativo #10?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afirmação incorreta A sobre Atualidades #10"
+        },
+        {
+          "id": "b",
+          "text": "Afirmação incorreta B sobre Atualidades #10"
+        },
+        {
+          "id": "c",
+          "text": "Afirmação incorreta C sobre Atualidades #10"
+        },
+        {
+          "id": "d",
+          "text": "Resposta correta Atualidades #10"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Explicação editorial-demo para Atualidades #10: a alternativa correta resume o conceito de forma inequívoca neste banco de demonstração.",
+      "sources": [],
+      "verificationStatus": "needs_review",
+      "contentHash": "90b8e9cb010cee5a",
+      "status": "editorial-demo"
+    }
+  ]
+}
