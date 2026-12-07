@@ -1,31 +1,59 @@
-import { Link } from "react-router-dom";
+import { useMemo } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { categoriesSeed } from "@qi/config";
-import { Card, Page } from "../components/ui";
-import { useAuth } from "../services/auth";
+import { Page } from "../components/ui";
+import { coverFor } from "../data/categoryCovers";
 
 export function CategoriesPage() {
-  const { user } = useAuth();
+  const [params] = useSearchParams();
+  const q = (params.get("q") ?? "").trim().toLowerCase();
+
+  const list = useMemo(() => {
+    if (!q) return categoriesSeed;
+    return categoriesSeed.filter(
+      (c) => c.name.toLowerCase().includes(q) || c.id.toLowerCase().includes(q),
+    );
+  }, [q]);
+
   return (
     <Page title="Categorias">
+      <p className="qi-serif" style={{ fontSize: "1.2rem", marginTop: -4 }}>
+        Escolha um universo e comece sua sessão.
+      </p>
+      {q ? (
+        <p style={{ marginBottom: 16 }}>
+          Resultados para “{params.get("q")}”: {list.length}
+        </p>
+      ) : null}
+
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fill, minmax(160px, 1fr))",
-          gap: 12,
+          gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
+          gap: 14,
         }}
       >
-        {categoriesSeed.map((c) => (
-          <Card key={c.id} style={{ borderTop: `3px solid ${c.color}` }}>
-            <h3 style={{ fontSize: "1.1rem", marginBottom: 6 }}>{c.name}</h3>
-            <p style={{ fontSize: "0.9rem", opacity: 0.85, marginBottom: 12 }}>
-              Explore o domínio e construa evidência de progresso.
-            </p>
-            {user ? (
-              <Link to={`/app/quiz/setup?category=${c.id}`}>Iniciar</Link>
-            ) : (
-              <Link to="/login">Entrar para jogar</Link>
-            )}
-          </Card>
+        {list.map((c) => (
+          <Link
+            key={c.id}
+            to={`/quiz/setup?category=${c.id}`}
+            style={{ textDecoration: "none", color: "inherit" }}
+          >
+            <article className="qi-card-quiz" style={{ width: "100%" }}>
+              <div
+                className="qi-card-cover"
+                style={{ ["--qi-cover" as string]: coverFor(c.id, c.color) }}
+              >
+                <span className="qi-pill" style={{ background: "rgba(255,255,255,0.18)", color: "#fff" }}>
+                  UNIVERSO
+                </span>
+              </div>
+              <div style={{ padding: "0.95rem 1rem 1.1rem" }}>
+                <h3 style={{ fontSize: "1.1rem", marginBottom: 6, color: "var(--qi-ink)" }}>{c.name}</h3>
+                <p style={{ fontSize: "0.9rem", margin: 0 }}>Jogar sem conta →</p>
+              </div>
+            </article>
+          </Link>
         ))}
       </div>
     </Page>

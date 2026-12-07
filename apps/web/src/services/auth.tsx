@@ -137,6 +137,17 @@ export function useAuth() {
 export function canAccessReport(
   entitlement: EntitlementInfo,
   sessionId: string,
+  ownerKey?: string | null,
 ): boolean {
-  return entitlement.premium || entitlement.oneShotSessionIds.includes(sessionId);
+  if (entitlement.premium || entitlement.oneShotSessionIds.includes(sessionId)) {
+    return true;
+  }
+  if (!ownerKey) return false;
+  try {
+    const raw = localStorage.getItem("qi.oneshot.v1");
+    const store = raw ? (JSON.parse(raw) as Record<string, string[]>) : {};
+    return (store[ownerKey] ?? []).includes(sessionId);
+  } catch {
+    return false;
+  }
 }

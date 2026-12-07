@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera e sobe checklists 610 (dias 25, 26, 27, 30/11/2026)."""
+"""Gera e sobe checklists 610 (dias 04 e 07/12/2026 · entrega de hoje)."""
 from __future__ import annotations
 
 import hashlib
@@ -23,6 +23,7 @@ TEMPLATE = Path("/home/eduardo/Downloads/433.docx")
 TOKEN = Path("/home/eduardo/workspaces/Borderless/docs-head/secrets/token.json")
 DEPLOY = "https://wilson-4613f.web.app"
 PROJECT = 610
+MONTH_NAME = "dezembro"
 FORBIDDEN = re.compile(r"smartcity|ajfmonitoramentos|smartcity-ademar", re.I)
 REL_TRASH = re.compile(
     r'<Relationship[^>]*Target="(?:mailto:admin@smartcity-ademar\.app|https://ajfmonitoramentos\.com/)"[^>]*/>',
@@ -38,216 +39,110 @@ HR_XML = (
 )
 
 DAYS = {
-    "25": {
-        "folder": "25",
+    "04": {
+        "folder": "04",
         "topics": [
             (
-                "Estrutura monorepo Quiz Intelligence",
-                "Repositório 610-Wilson criado com apps/web, functions, packages e docs Spec-Driven.",
-                ["Workspaces npm", "packages/config, contracts e domain"],
-                ["Base modular para evolução", "Config comercial centralizada"],
+                "Quiz convidado sem conta",
+                "Fluxo público /quiz permite jogar a sessão completa sem cadastro prévio.",
+                ["Rotas públicas no App.tsx", "userId guest na sessão local"],
+                ["Barreira de entrada zero", "Conversão só no climax do resultado"],
             ),
             (
-                "Pesquisa e PROJECT_CONTEXT",
-                "Documentos de pesquisa competitiva e contexto consolidado para o time.",
-                ["docs/research/*", "docs/PROJECT_CONTEXT.md"],
-                ["Decisões rastreáveis", "Design não genérico"],
+                "Modal de desbloqueio R$ 19,90",
+                "Ao concluir, UnlockResultModal anima o preço e o CTA de liberar o relatório.",
+                ["UnlockResultModal.tsx", "localEntitlements one-shot"],
+                ["Monetização no momento de desejo", "Copy clara do valor"],
             ),
             (
-                "Direção visual Atlas Noturno",
-                "Comparação de três direções e escolha fundamentada com tokens tipográficos.",
-                ["Fraunces + Source Sans 3", "Paleta tinta/papel/cobre"],
-                ["Identidade própria", "Tema mobile-first"],
+                "Conta só depois de decidir pagar",
+                "Cadastro/login entram após o interesse no relatório, não antes do quiz.",
+                ["QuizCompletePage → cadastro/checkout", "canAccessReport"],
+                ["Menos fricção no início", "Conta com propósito explícito"],
             ),
             (
-                "Especificações e ADRs",
-                "Requirements, design técnico, data model, threat model e ADRs 001–004.",
-                ["REQ-AUTH/QUIZ/SCORE/BILLING/AI/SEC", "Matriz de rastreabilidade"],
-                ["Aceitação verificável", "Paywall estrutural documentado"],
+                "Checkout simulado pós-cadastro",
+                "Página de checkout mock libera entitlement local e abre o relatório.",
+                ["CheckoutPage", "productsSimulated report_oneshot"],
+                ["Demo comercial sem cobrança real", "Paywall estrutural preservado"],
             ),
             (
-                "Motor score.v1",
-                "Pontuação, créditos e máquina de estados com testes determinísticos.",
-                ["Vitest T03–T07 T31 T33", "Bônus só no índice geral"],
-                ["Sem QI/percentil inventado", "Progresso 0–100%"],
+                "API de IA na Vercel (Hobby)",
+                "OpenAI fora do Firebase Spark: serviço quiz-intelligence-ai no time 410-borderless.",
+                ["apps/ai-api", "OPENAI_API_KEY / AI_ADMIN_TOKEN"],
+                ["Sem Blaze obrigatório", "Alias público quiz-intelligence-ai.vercel.app"],
             ),
             (
-                "Banco editorial de 180 perguntas",
-                "Fixtures equilibradas em 18 categorias com status editorial-demo.",
-                ["tests/fixtures/questions.json", "Sem gabarito no fluxo free"],
-                ["Cliente testa o quiz completo", "IA marcada como em desenvolvimento"],
+                "Perguntas geradas ao iniciar",
+                "start-quiz cria o lote na hora (main + bônus) quando o usuário entra na sessão.",
+                ["POST /api/start-quiz", "createSession async no setup"],
+                ["Conteúdo fresco por partida", "Loading explícito na UI"],
             ),
             (
-                "Landing publicada no Hosting",
-                "SPA no Firebase Hosting wilson-4613f com banner DEMO e aviso de IA.",
-                [DEPLOY, "robots.txt e sitemap públicos"],
-                ["URL oficial para o cliente", "Ambiente simulado explícito"],
+                "Gabarito selado AES-256-GCM",
+                "Client recebe só enunciado/opções; respostas corretas ficam no answerSeal.",
+                ["sealPrivates / unsealPrivates", "AI_SESSION_SECRET"],
+                ["Sem cola no localStorage", "Pontuação só via score-quiz"],
             ),
         ],
         "images": [
-            ("01-page-full.png", "Landing publicada"),
-            ("02-detalhe-hero.png", "Detalhe — hero Atlas intelectual"),
-            ("03-detalhe-ia.png", "Detalhe — aviso IA em desenvolvimento"),
-            ("04-detalhe-nav.png", "Detalhe — navegação pública"),
+            ("01-page-full.png", "Landing com os 5 universos"),
+            ("02-detalhe-categorias.png", "Detalhe — grade Esporte a História"),
+            ("03-detalhe-setup.png", "Detalhe — setup gerando perguntas com IA"),
+            ("04-detalhe-modal.png", "Detalhe — modal de desbloqueio do resultado"),
         ],
     },
-    "26": {
-        "folder": "26",
+    "07": {
+        "folder": "07",
         "topics": [
             (
-                "Autenticação Firebase Email/Senha",
-                "Cadastro, login e recuperação integrados ao projeto wilson-4613f.",
-                ["Auth client SDK", "Contas seed demo e admin"],
-                ["Cliente entra sem setup local", "Fluxo real de autenticação"],
+                "Pontuação via score-quiz",
+                "Relatório chama a Vercel para abrir o selo e devolver acertos/explicações.",
+                ["POST /api/score-quiz", "buildProtectedResult async"],
+                ["Algoritmo score.v1 no servidor", "Explicações só no relatório pago"],
             ),
             (
-                "Conta Premium de demonstração",
-                "Entitlement Premium por e-mail seedado para liberar relatórios sem pagamento.",
-                ["demo@quizintelligence.app", "Badge Premium no dashboard"],
-                ["Demonstração comercial sem cobrança", "Paywall preservado para free"],
+                "Fallback editorial se a IA falhar",
+                "Se start-quiz cair, a sessão usa o banco fixture das 5 categorias.",
+                ["createFixtureSession", "console.warn com motivo"],
+                ["Quiz não trava offline da API", "Experiência contínua"],
             ),
             (
-                "Dashboard de participação",
-                "Indicadores free de sessões e categorias exploradas sem vazar desempenho pago.",
-                ["Sessões concluídas", "Categorias exploradas"],
-                ["Gamificação sem compulsão", "Separação free/premium"],
+                "Escopo oficial de 5 categorias",
+                "Produto limitado a Esporte, Política, Matemática, Geografia e História.",
+                ["categoriesSeed em packages/config", "ALLOWED_CATEGORY_IDS"],
+                ["Promessa comercial clara", "Sem universos fora do briefing"],
             ),
             (
-                "Exploração de 18 categorias",
-                "Grade de categorias com identidade visual e atalho para iniciar quiz.",
-                ["categoriesSeed em packages/config", "Rota /categorias"],
-                ["Cobertura ampla de saberes", "Entrada rápida no fluxo"],
+                "Capas e landing alinhadas",
+                "Landing, capas e copy falam só dos 5 conteúdos oficiais.",
+                ["categoryCovers.ts", "LandingPage Os 5 universos"],
+                ["Portal coerente com o briefing", "Menos ruído visual"],
             ),
             (
-                "Planos com preços simulados",
-                "Free, avulso e Premium com valores centralizados e rotulados como simulados.",
-                ["productsSimulated", "Sem preço hardcoded como fonte de verdade"],
-                ["Transparência comercial", "Pronto para trocar valores"],
+                "Fixture filtrado (50 perguntas)",
+                "Banco demo reduzido: 10 perguntas por categoria, inclusive Política.",
+                ["tests/fixtures/questions.json", "politics mapeado"],
+                ["Fallback com cobertura completa", "Sem lixo de categorias antigas"],
             ),
             (
-                "Firestore rules default deny",
-                "Coleções privadas para resultados, relatórios, entitlements e gabaritos.",
-                ["firestore.rules", "Deploy rules no projeto"],
-                ["Paywall estrutural", "Cliente não escreve pontuação"],
+                "Docs e redeploy da API",
+                "VERCEL_AI_API / OPENAI_SETUP atualizados; start-quiz e score-quiz em produção.",
+                ["docs/integrations/*", "Alias quiz-intelligence-ai.vercel.app"],
+                ["Handoff reproduzível", "Smoke test HTTP 200"],
             ),
             (
-                "Cloud Functions contrato local",
-                "Funções de sessão, relatório protegido, webhook mock e geração IA preparadas.",
-                ["functions/src/index.ts", "MockPaymentProvider bloqueado em PRODUCTION"],
-                ["Arquitetura pronta para Blaze", "Sem upgrade automático"],
+                "Validação de categoria no client",
+                "createSession rejeita ids fora do escopo antes de chamar a IA.",
+                ["assertAllowedCategory", "QuizSetup só lista as 5"],
+                ["API e UI com o mesmo contrato", "Evita sessão órfã"],
             ),
         ],
         "images": [
-            ("01-page-full.png", "Dashboard Premium demo"),
-            ("02-detalhe-dashboard.png", "Detalhe — cards de participação"),
-            ("03-detalhe-categorias.png", "Detalhe — grade de categorias"),
-            ("04-detalhe-planos.png", "Detalhe — planos simulados"),
-        ],
-    },
-    "27": {
-        "folder": "27",
-        "topics": [
-            (
-                "Jornada completa de quiz",
-                "10 perguntas da categoria + 5 bônus sem feedback de acerto/erro durante a sessão.",
-                ["Máquina CREATED→COMPLETED", "Retomada local no DEMO"],
-                ["Fluxo jogável de ponta a ponta", "Sem revelar desempenho prematuro"],
-            ),
-            (
-                "Conclusão e paywall seguro",
-                "Conclusão confirma participação; paywall comunica valor sem inventar resultado pessoal.",
-                ["Página de paywall", "Checkout simulado sem liberação local"],
-                ["Sem percentis falsos", "Sucesso no browser não libera relatório"],
-            ),
-            (
-                "Relatório individual Premium",
-                "Pontuação, taxa de acertos, explicações e algoritmo score.v1 para conta demo.",
-                ["buildProtectedResult", "Somente com entitlement"],
-                ["Cliente vê o produto pago", "Dados não vazam no free"],
-            ),
-            (
-                "Atlas de conhecimento",
-                "Radar Recharts e créditos por categoria no mapa Premium.",
-                ["Rota /app/mapa", "Gráfico real, não imagem estática"],
-                ["Metáfora de universo de saberes", "Evidência visual de progresso"],
-            ),
-            (
-                "Assinatura e status Premium",
-                "Tela de gerenciamento com status seedado e planos simulados.",
-                ["/app/assinatura", "Fonte seed/firestore"],
-                ["Demonstração da vigência", "Base para provedor real"],
-            ),
-            (
-                "Correção de resolução de perguntas",
-                "Busca da pergunta atual por ID evita falha no bônus e conclui as 15 respostas.",
-                ["getPublic(id)", "Redeploy Hosting"],
-                ["Sessão completa estável", "Relatório gerável"],
-            ),
-            (
-                "Verificação no navegador real",
-                "Login demo, quiz até conclusão e captura de evidências no site publicado.",
-                [DEPLOY, "Screenshots do dia 27"],
-                ["Evidência reproduzível", "QA visual do fluxo Premium"],
-            ),
-        ],
-        "images": [
-            ("01-page-full.png", "Conclusão da sessão"),
-            ("02-detalhe-relatorio.png", "Detalhe — relatório individual"),
-            ("03-detalhe-atlas.png", "Detalhe — atlas/radar"),
-            ("04-detalhe-assinatura.png", "Detalhe — status Premium"),
-        ],
-    },
-    "30": {
-        "folder": "30",
-        "topics": [
-            (
-                "Setup de quiz configurável",
-                "Seleção de categoria com aviso explícito de relatório pago antes de iniciar.",
-                ["/app/quiz/setup", "18 opções"],
-                ["Expectativa correta do cliente", "Entrada clara na sessão"],
-            ),
-            (
-                "Página Como funciona",
-                "Passo a passo da jornada intelectual e política de feedback.",
-                ["7 etapas descritas", "Sem urgência artificial"],
-                ["Onboarding transparente", "Confiança comercial"],
-            ),
-            (
-                "FAQ e documentos legais minuta",
-                "FAQ, privacidade e termos como minutas sujeitas a revisão jurídica.",
-                ["/faq /privacidade /termos", "Sem alegação de conformidade definitiva"],
-                ["Base LGPD preparada", "Comunicação honesta"],
-            ),
-            (
-                "Painel administrativo DEMO",
-                "Admin por e-mail seedado com visão de categorias, pontuação e flags.",
-                ["admin@quizintelligence.app", "/admin"],
-                ["Operação editorial visível", "IA ainda desabilitada"],
-            ),
-            (
-                "Harness verify e testes",
-                "Vitest de domínio/segurança/holdout e verify do bundle sem segredos.",
-                ["npm test", "scripts/verify-bundle.ts"],
-                ["Hard gates locais", "Mock bloqueado em PRODUCTION"],
-            ),
-            (
-                "Documentação de integrações futuras",
-                "Guias Firebase, Spark→Blaze, OpenAI, pagamento e secrets.",
-                ["docs/integrations/*", "DEPLOYMENT_CHECKLIST"],
-                ["Handoff sem reconstruir arquitetura", "Sem pedir segredo no chat"],
-            ),
-            (
-                "Publicação GitHub e Drive",
-                "Repositório privado 610-wilson e checklists 25/26/27/30 no Drive do projeto 610.",
-                ["BorderlessPc2/610-wilson", "Checklist 610 por dia"],
-                ["Código e evidências entregues", "Cliente acessa URL + demo"],
-            ),
-        ],
-        "images": [
-            ("01-page-full.png", "Setup do quiz"),
-            ("02-detalhe-setup.png", "Detalhe — configuração de categoria"),
-            ("03-detalhe-como.png", "Detalhe — como funciona"),
-            ("04-detalhe-faq.png", "Detalhe — FAQ"),
+            ("01-page-full.png", "Categorias oficiais no portal"),
+            ("02-detalhe-quiz.png", "Detalhe — pergunta gerada na sessão"),
+            ("03-detalhe-relatorio.png", "Detalhe — relatório com score da API"),
+            ("04-detalhe-admin.png", "Detalhe — admin com 5 categorias"),
         ],
     },
 }
@@ -268,17 +163,17 @@ def add_text(paragraph, text, size, bold=False):
 
 def topic_block(doc, number, title, body, diamonds, benefits):
     heading = doc.add_paragraph()
-    add_text(heading, f"{number}. {title}", 17, bold=True)
+    add_text(heading, f"{number}. {title}", 15, bold=True)
     paragraph = doc.add_paragraph()
-    add_text(paragraph, body, 15)
+    add_text(paragraph, body, 13)
     for diamond in diamonds:
         line = doc.add_paragraph()
-        add_text(line, f"🔹 {diamond}", 15)
+        add_text(line, f"🔹 {diamond}", 13)
     benefits_title = doc.add_paragraph()
-    add_text(benefits_title, "✔️ Benefícios:", 15, bold=True)
+    add_text(benefits_title, "✔️ Benefícios:", 13, bold=True)
     for benefit in benefits:
         line = doc.add_paragraph()
-        add_text(line, benefit, 15)
+        add_text(line, benefit, 13)
     separator = doc.add_paragraph()
     separator._p.append(hr_run())
 
@@ -349,7 +244,7 @@ def assert_document(path: Path, labels) -> None:
 def build_day(day: str):
     cfg = DAYS[day]
     shots = ROOT / "screenshots" / cfg["folder"]
-    out = ROOT / f"Checklist-610-Novembro-{day}.docx"
+    out = ROOT / f"Checklist-610-Dezembro-{day}.docx"
     topics = cfg["topics"]
     images = cfg["images"]
     assert len(topics) >= 7
@@ -397,7 +292,7 @@ def build_day(day: str):
     images_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     jump = images_title.add_run()
     jump.add_break(WD_BREAK.PAGE)
-    add_text(images_title, "Imagens", 17, bold=True)
+    add_text(images_title, "Imagens", 15, bold=True)
 
     labels = []
     for index, (filename, caption) in enumerate(images, start=1):
@@ -405,7 +300,7 @@ def build_day(day: str):
         labels.append(label)
         caption_paragraph = doc.add_paragraph()
         caption_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        add_text(caption_paragraph, label, 15, bold=True)
+        add_text(caption_paragraph, label, 13, bold=True)
         picture = doc.add_paragraph()
         picture.alignment = WD_ALIGN_PARAGRAPH.CENTER
         image_path = shots / filename
@@ -536,20 +431,32 @@ def main():
     else:
         month_parent_children = base_children
     month = (
-        find_named(month_parent_children, "novembro")
-        or find_named(month_parent_children, "Novembro")
-        or find_named(month_parent_children, "11")
-        or find_named(month_parent_children, "11 - Nov")
+        find_named(month_parent_children, MONTH_NAME)
+        or find_named(month_parent_children, MONTH_NAME.capitalize())
+        or find_named(month_parent_children, "12")
+        or find_named(month_parent_children, "12 - Dez")
     )
     if month:
         month_id = month["id"]
         print("Mês:", month["name"])
     else:
-        month_id = ensure_folder(service, month_parent, "novembro")
-        print("Criado mês novembro")
+        month_id = ensure_folder(service, month_parent, MONTH_NAME)
+        print("Criado mês", MONTH_NAME)
 
     for day, path in built.items():
-        day_id = ensure_folder(service, month_id, day)
+        # pastas 04/12 e 07/12 (virada dezembro)
+        day_names = [day, f"{day}/12", f"{day}-12"]
+        day_id = None
+        kids = list_children(service, month_id)
+        for name in day_names:
+            found = find_named(kids, name)
+            if found:
+                day_id = found["id"]
+                print("Pasta dia:", found["name"])
+                break
+        if not day_id:
+            day_id = ensure_folder(service, month_id, day)
+            print("Criado dia", day)
         uploaded = upload_checklist(service, day_id, path)
         print("Upload", day, uploaded["id"], uploaded["name"])
 

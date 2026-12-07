@@ -40,7 +40,7 @@ export function DashboardPage() {
       </div>
       <h2 style={{ marginTop: 28 }}>Categorias rápidas</h2>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-        {categoriesSeed.slice(0, 8).map((c) => (
+        {categoriesSeed.map((c) => (
           <Link key={c.id} to={`/app/quiz/setup?category=${c.id}`}>
             <Button variant="ghost">{c.name}</Button>
           </Link>

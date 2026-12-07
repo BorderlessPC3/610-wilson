@@ -1,54 +1,70 @@
 import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
+import { productsSimulated } from "@qi/config";
 import { Button, Card, Page } from "../components/ui";
+import { useAuth } from "../services/auth";
+import { grantLocalOneShot, setPendingUnlockSession } from "../services/localEntitlements";
 
 export function CheckoutPage() {
   const { sessionId = "" } = useParams();
-  const [status, setStatus] = useState<"idle" | "pending" | "failed" | "info">("idle");
+  const { user } = useAuth();
+  const nav = useNavigate();
+  const [paying, setPaying] = useState(false);
+  const [done, setDone] = useState(false);
+
+  const price = (productsSimulated.reportOneShot.priceCents / 100).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  });
+
+  if (!user) {
+    setPendingUnlockSession(sessionId);
+    return (
+      <Navigate
+        to={`/cadastro?next=${encodeURIComponent(`/quiz/${sessionId}/checkout`)}`}
+        replace
+      />
+    );
+  }
+
+  async function paySimulated() {
+    setPaying(true);
+    await new Promise((r) => setTimeout(r, 900));
+    grantLocalOneShot(user!.uid, sessionId);
+    setPaying(false);
+    setDone(true);
+    window.setTimeout(() => nav(`/quiz/${sessionId}/relatorio`), 700);
+  }
 
   return (
-    <Page title="Checkout simulado">
-      <Card>
-        <p>
-          Provedor de pagamento: <strong>mock</strong>. Nenhuma cobrança real é realizada. Em
-          ambientes sem Cloud Functions, o checkout simulado não concede entitlement automaticamente.
-          Use a conta Premium de demonstração para ver relatórios.
+    <Page title="Desbloquear relatório">
+      <Card style={{ maxWidth: 480, margin: "0 auto" }}>
+        <p className="qi-serif" style={{ fontSize: "1.2rem" }}>
+          Relatório individual desta sessão
         </p>
-        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+        <p>
+          Inclui pontuação, gabarito, explicações e recomendações. Valor:{" "}
+          <strong style={{ color: "var(--qi-coral)", fontSize: "1.35rem" }}>{price}</strong>
+        </p>
+        <p style={{ fontSize: "0.92rem" }}>
+          Ambiente de demonstração: pagamento simulado. Nenhuma cobrança real.
+        </p>
+
+        {!done ? (
           <Button
-            onClick={() => {
-              setStatus("pending");
-            }}
+            variant="coral"
+            disabled={paying}
+            onClick={() => void paySimulated()}
+            style={{ width: "100%", minHeight: 52 }}
           >
-            Simular pendente
+            {paying ? "Processando…" : `Pagar ${price} e ver resultado`}
           </Button>
-          <Button
-            variant="danger"
-            onClick={() => {
-              setStatus("failed");
-            }}
-          >
-            Simular recusa
-          </Button>
-          <Button
-            variant="ghost"
-            onClick={() => {
-              setStatus("info");
-            }}
-          >
-            Simular aprovado (sem liberação local)
-          </Button>
-        </div>
-        {status === "pending" ? <p>Pagamento pendente (simulado).</p> : null}
-        {status === "failed" ? <p style={{ color: "var(--qi-danger)" }}>Pagamento recusado (simulado).</p> : null}
-        {status === "info" ? (
-          <p>
-            Evento de sucesso no navegador não libera relatório. A liberação exige webhook/Functions
-            ou conta demo Premium.
-          </p>
-        ) : null}
-        <p style={{ marginTop: 16 }}>
-          <Link to={`/app/quiz/${sessionId}/conclusao`}>Voltar à conclusão</Link>
+        ) : (
+          <p style={{ color: "var(--qi-success)" }}>Pagamento simulado aprovado. Abrindo relatório…</p>
+        )}
+
+        <p style={{ marginTop: 16, marginBottom: 0 }}>
+          <Link to={`/quiz/${sessionId}/conclusao`}>Voltar</Link>
         </p>
       </Card>
     </Page>

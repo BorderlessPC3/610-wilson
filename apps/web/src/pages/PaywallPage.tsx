@@ -21,8 +21,8 @@ export function PaywallPage() {
           pessoais inventados nem percentis sem base metodológica.
         </p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-          <Link to={`/app/checkout/${sessionId}`}>
-            <Button>Checkout simulado</Button>
+          <Link to={`/quiz/${sessionId}/checkout`}>
+            <Button>Desbloquear por R$&nbsp;19,90</Button>
           </Link>
           <Link to="/planos">
             <Button variant="ghost">Ver Premium</Button>

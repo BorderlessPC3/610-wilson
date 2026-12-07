@@ -1,4 +1,4 @@
-import { scoringConfig } from "@qi/config";
+import { ALLOWED_CATEGORY_IDS, scoringConfig } from "@qi/config";
 import type { SessionStatus } from "@qi/contracts";
 import { scoreSession, transition, type AnswerRecord } from "@qi/domain";
 import {
@@ -8,6 +8,11 @@ import {
   listPublicByCategory,
   type PublicQuestion,
 } from "./questionBank";
+
+function assertAllowedCategory(categoryId: string): string {
+  if ((ALLOWED_CATEGORY_IDS as readonly string[]).includes(categoryId)) return categoryId;
+  throw new Error("Categoria fora do escopo oficial (esporte, política, matemática, geografia, história)");
+}
 
 export type LocalSession = {
   id: string;
@@ -23,10 +28,27 @@ export type LocalSession = {
   }>;
   createdAt: string;
   updatedAt: string;
+  /** Perguntas públicas geradas pela IA (quando source=ai) */
+  questions?: PublicQuestion[];
+  /** Pacote selado com gabarito (só a API Vercel abre) */
+  answerSeal?: string;
+  source?: "fixture" | "ai";
   result?: ReturnType<typeof scoreSession>;
+  scoredDetails?: Array<{
+    questionId: string;
+    question: string;
+    selectedOptionId: string;
+    correctOptionId: string;
+    explanation: string;
+    correct: boolean;
+    isBonus: boolean;
+    categoryId: string;
+    difficulty: string;
+  }>;
 };
 
 const STORAGE_KEY = "qi.sessions.v1";
+const AI_URL = (import.meta.env.VITE_AI_API_URL as string | undefined)?.replace(/\/$/, "") ?? "";
 
 function loadAll(): Record<string, LocalSession> {
   try {
@@ -40,13 +62,14 @@ function saveAll(data: Record<string, LocalSession>) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
 }
 
-export function createSession(userId: string, categoryId: string): LocalSession {
+function createFixtureSession(userId: string, categoryId: string): LocalSession {
+  categoryId = assertAllowedCategory(categoryId);
   const main = listPublicByCategory(categoryId, scoringConfig.mainQuestions);
   const bonus = listBonusPublic(categoryId, scoringConfig.bonusQuestions);
   if (main.length < scoringConfig.mainQuestions) {
     throw new Error("Perguntas insuficientes na categoria");
   }
-  const session: LocalSession = {
+  return {
     id: crypto.randomUUID(),
     userId,
     categoryId,
@@ -56,7 +79,52 @@ export function createSession(userId: string, categoryId: string): LocalSession 
     answers: [],
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
+    source: "fixture",
   };
+}
+
+/** Cria sessão: tenta IA na Vercel; se falhar, usa banco editorial-demo. */
+export async function createSession(userId: string, categoryId: string): Promise<LocalSession> {
+  categoryId = assertAllowedCategory(categoryId);
+  let session: LocalSession;
+
+  if (AI_URL) {
+    try {
+      const res = await fetch(`${AI_URL}/api/start-quiz`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          categoryId,
+          // lotes menores = mais chance de caber no timeout Hobby
+          mainCount: 5,
+          bonusCount: 3,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.detail || data.error || `HTTP ${res.status}`);
+      const questions = (data.questions ?? []) as PublicQuestion[];
+      session = {
+        id: crypto.randomUUID(),
+        userId,
+        categoryId,
+        status: transition("CREATED", "CATEGORY_IN_PROGRESS"),
+        mainQuestionIds: data.mainQuestionIds ?? [],
+        bonusQuestionIds: data.bonusQuestionIds ?? [],
+        answers: [],
+        createdAt: new Date().toISOString(),
+        updatedAt: new Date().toISOString(),
+        questions,
+        answerSeal: data.answerSeal,
+        source: "ai",
+      };
+    } catch (err) {
+      console.warn("IA start-quiz falhou, usando fixture:", err);
+      session = createFixtureSession(userId, categoryId);
+    }
+  } else {
+    session = createFixtureSession(userId, categoryId);
+  }
+
   const all = loadAll();
   all[session.id] = session;
   saveAll(all);
@@ -73,6 +141,13 @@ export function listUserSessions(userId: string): LocalSession[] {
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
+function resolvePublic(session: LocalSession, id: string): PublicQuestion | undefined {
+  if (session.questions?.length) {
+    return session.questions.find((q) => q.id === id);
+  }
+  return getPublic(id);
+}
+
 export function currentPublicQuestion(session: LocalSession): {
   question: PublicQuestion;
   index: number;
@@ -83,7 +158,7 @@ export function currentPublicQuestion(session: LocalSession): {
     const answered = session.answers.filter((a) => !a.isBonus).length;
     if (answered >= session.mainQuestionIds.length) return null;
     const id = session.mainQuestionIds[answered]!;
-    const question = getPublic(id);
+    const question = resolvePublic(session, id);
     if (!question) return null;
     return {
       question,
@@ -96,7 +171,7 @@ export function currentPublicQuestion(session: LocalSession): {
     const answered = session.answers.filter((a) => a.isBonus).length;
     if (answered >= session.bonusQuestionIds.length) return null;
     const id = session.bonusQuestionIds[answered]!;
-    const question = getPublic(id);
+    const question = resolvePublic(session, id);
     if (!question) return null;
     return {
       question,
@@ -148,8 +223,52 @@ export function submitLocalAnswer(
   return session;
 }
 
-/** Only call when entitlement allows. Uses private bank in memory. */
-export function buildProtectedResult(session: LocalSession) {
+/** Relatório: sessão IA usa score na Vercel; fixture usa banco local. */
+export async function buildProtectedResult(session: LocalSession) {
+  if (session.source === "ai" && session.answerSeal && AI_URL) {
+    const res = await fetch(`${AI_URL}/api/score-quiz`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        categoryId: session.categoryId,
+        answerSeal: session.answerSeal,
+        answers: session.answers,
+      }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || data.error || "Falha ao pontuar");
+
+    const all = loadAll();
+    const stored = all[session.id];
+    if (stored) {
+      stored.scoredDetails = data.details;
+      all[session.id] = stored;
+      saveAll(all);
+    }
+
+    return {
+      result: {
+        algorithmVersion: "score.v1" as const,
+        sessionScore: data.sessionScore,
+        accuracy: data.accuracy,
+        validAnswers: data.validAnswers,
+        correctCount: data.correctCount,
+        progress: {
+          categoryCredits: { [session.categoryId]: data.correctCount },
+          creditedQuestionIds: { [session.categoryId]: [] as string[] },
+          generalCredits: 0,
+          generalCreditedQuestionIds: [] as string[],
+          xp: data.sessionScore,
+        },
+        categoryPercents: {
+          [session.categoryId]: Math.round(data.accuracy * 100),
+        },
+        generalPercent: Math.round(data.accuracy * 100),
+      },
+      details: data.details,
+    };
+  }
+
   const ids = [...session.mainQuestionIds, ...session.bonusQuestionIds];
   const privates = getPrivateByIds(ids);
   const byId = new Map(privates.map((q) => [q.id, q]));

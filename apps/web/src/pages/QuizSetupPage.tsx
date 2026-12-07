@@ -12,19 +12,24 @@ export function QuizSetupPage() {
   const { user } = useAuth();
   const nav = useNavigate();
   const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
 
   const cat = useMemo(
     () => categoriesSeed.find((c) => c.id === categoryId),
     [categoryId],
   );
 
-  function start() {
-    if (!user) return;
+  async function start() {
+    setError("");
+    setLoading(true);
     try {
-      const session = createSession(user.uid, categoryId);
-      nav(`/app/quiz/${session.id}`);
+      const owner = user?.uid ?? "guest";
+      const session = await createSession(owner, categoryId);
+      nav(`/quiz/${session.id}`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Erro ao criar sessão");
+    } finally {
+      setLoading(false);
     }
   }
 
@@ -32,25 +37,22 @@ export function QuizSetupPage() {
     <Page title="Configurar quiz">
       <Card>
         <p>
-          10 perguntas de {cat?.name ?? categoryId} + 5 bônus. Relatórios detalhados são pagos. Sem
-          feedback de acerto/erro durante a sessão.
+          A IA gera as perguntas na hora (categoria + bônus). Pode jogar sem criar conta. O
+          relatório detalhado é opcional e pago só no final.
         </p>
+        {!user ? (
+          <p className="qi-serif" style={{ fontSize: "1.05rem" }}>
+            Sem cadastro para jogar. Conta só se quiser desbloquear o resultado.
+          </p>
+        ) : null}
         <label>
           Categoria
           <select
             value={categoryId}
             onChange={(e) => setCategoryId(e.target.value)}
-            style={{
-              display: "block",
-              width: "100%",
-              marginTop: 8,
-              minHeight: 44,
-              borderRadius: 10,
-              background: "#0E1412",
-              color: "var(--qi-paper)",
-              border: "1px solid rgba(196,165,116,0.35)",
-              padding: "0.5rem",
-            }}
+            className="qi-field"
+            style={{ marginTop: 8 }}
+            disabled={loading}
           >
             {categoriesSeed.map((c) => (
               <option key={c.id} value={c.id}>
@@ -59,9 +61,16 @@ export function QuizSetupPage() {
             ))}
           </select>
         </label>
+        {loading ? (
+          <p style={{ marginTop: 12, color: "var(--qi-accent)" }}>
+            Gerando perguntas com a IA… isso leva alguns segundos.
+          </p>
+        ) : null}
         {error ? <p style={{ color: "var(--qi-danger)" }}>{error}</p> : null}
         <div style={{ marginTop: 16 }}>
-          <Button onClick={start}>Iniciar sessão</Button>
+          <Button onClick={() => void start()} style={{ width: "100%" }} disabled={loading}>
+            {loading ? "Gerando…" : "▶ Iniciar agora"}
+          </Button>
         </div>
       </Card>
     </Page>

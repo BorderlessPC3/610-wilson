@@ -213,7 +213,15 @@ export const generateQuestionBatch = onCall(async (request) => {
     categoryId: String(request.data.categoryId ?? "history"),
     count: Number(request.data.count ?? 5),
   });
-  return { batch, notice: "AI generation pipeline mock/contract only" };
+  const providerName = process.env.QUESTION_PROVIDER ?? "mock";
+  return {
+    batch,
+    provider: providerName,
+    notice:
+      providerName === "openai"
+        ? "Lote gerado via OpenAI. Status draft · precisa revisão editorial antes de publicar."
+        : "AI generation pipeline mock/contract only",
+  };
 });
 
 export const getSessionSummary = onCall(async (request) => {

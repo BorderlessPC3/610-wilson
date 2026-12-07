@@ -56,14 +56,24 @@ export function App() {
         <Route path="/privacidade" element={<PrivacyPage />} />
         <Route path="/termos" element={<TermsPage />} />
 
+        {/* Quiz público: sem conta e sem pagamento até o fim */}
+        <Route path="/quiz/setup" element={<QuizSetupPage />} />
+        <Route path="/quiz/:sessionId" element={<QuizPlayPage />} />
+        <Route path="/quiz/:sessionId/conclusao" element={<QuizCompletePage />} />
+        <Route path="/quiz/:sessionId/checkout" element={<CheckoutPage />} />
+        <Route path="/quiz/:sessionId/relatorio" element={<ReportPage />} />
+        <Route path="/quiz/:sessionId/paywall" element={<PaywallPage />} />
+
+        {/* aliases legados /app/quiz → público */}
+        <Route path="/app/quiz/setup" element={<QuizSetupPage />} />
+        <Route path="/app/quiz/:sessionId" element={<QuizPlayPage />} />
+        <Route path="/app/quiz/:sessionId/conclusao" element={<QuizCompletePage />} />
+        <Route path="/app/quiz/:sessionId/paywall" element={<PaywallPage />} />
+        <Route path="/app/checkout/:sessionId" element={<CheckoutPage />} />
+        <Route path="/app/relatorio/:sessionId" element={<ReportPage />} />
+
         <Route path="/app/onboarding" element={<Private><OnboardingPage /></Private>} />
         <Route path="/app" element={<Private><DashboardPage /></Private>} />
-        <Route path="/app/quiz/setup" element={<Private><QuizSetupPage /></Private>} />
-        <Route path="/app/quiz/:sessionId" element={<Private><QuizPlayPage /></Private>} />
-        <Route path="/app/quiz/:sessionId/conclusao" element={<Private><QuizCompletePage /></Private>} />
-        <Route path="/app/quiz/:sessionId/paywall" element={<Private><PaywallPage /></Private>} />
-        <Route path="/app/checkout/:sessionId" element={<Private><CheckoutPage /></Private>} />
-        <Route path="/app/relatorio/:sessionId" element={<Private><ReportPage /></Private>} />
         <Route path="/app/mapa" element={<Private><AtlasPage /></Private>} />
         <Route path="/app/historico" element={<Private><HistoryPage /></Private>} />
         <Route path="/app/conquistas" element={<Private><AchievementsPage /></Private>} />

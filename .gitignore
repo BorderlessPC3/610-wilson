@@ -17,3 +17,8 @@ serviceAccount*.json
 docs/checklists-610/Checklist-*.docx
 apps/web/dist
 functions/lib
+functions/.env
+docs/ai-drafts/
+apps/ai-api/.env
+apps/ai-api/.vercel
+apps/web/.env

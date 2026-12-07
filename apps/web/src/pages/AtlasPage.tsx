@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import {
   PolarAngleAxis,
   PolarGrid,
@@ -13,6 +14,38 @@ import { Card, Page } from "../components/ui";
 export function AtlasPage() {
   const { user, entitlement } = useAuth();
   const sessions = user ? listUserSessions(user.uid).filter((s) => s.status === "COMPLETED") : [];
+  const [credits, setCredits] = useState<Record<string, number>>({});
+
+  useEffect(() => {
+    if (!entitlement.premium || !sessions.length) {
+      setCredits({});
+      return;
+    }
+    let cancelled = false;
+    void (async () => {
+      const next: Record<string, number> = {};
+      for (const s of sessions) {
+        try {
+          if (s.scoredDetails?.length) {
+            for (const d of s.scoredDetails) {
+              if (d.correct) next[d.categoryId] = (next[d.categoryId] ?? 0) + 1;
+            }
+            continue;
+          }
+          const { result } = await buildProtectedResult(s);
+          for (const [cat, value] of Object.entries(result.progress.categoryCredits)) {
+            next[cat] = (next[cat] ?? 0) + value;
+          }
+        } catch {
+          // ignore incomplete
+        }
+      }
+      if (!cancelled) setCredits(next);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [entitlement.premium, user?.uid, sessions.map((s) => s.id).join("|")]);
 
   if (!entitlement.premium) {
     return (
@@ -27,21 +60,9 @@ export function AtlasPage() {
     );
   }
 
-  const credits: Record<string, number> = {};
-  for (const s of sessions) {
-    try {
-      const { result } = buildProtectedResult(s);
-      for (const [cat, value] of Object.entries(result.progress.categoryCredits)) {
-        credits[cat] = (credits[cat] ?? 0) + value;
-      }
-    } catch {
-      // ignore incomplete
-    }
-  }
-
-  const data = categoriesSeed.slice(0, 8).map((c) => ({
+  const data = categoriesSeed.map((c) => ({
     subject: c.name,
-    value: Math.min(100, (credits[c.id] ?? 0)),
+    value: Math.min(100, credits[c.id] ?? 0),
   }));
 
   return (

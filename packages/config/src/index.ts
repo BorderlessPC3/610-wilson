@@ -45,7 +45,7 @@ export const productsSimulated = {
 } as const;
 
 export const featureFlags = {
-  aiGenerationEnabled: false,
+  aiGenerationEnabled: true,
   aiGenerationNotice: true,
   paymentsSimulated: true,
   demoBanner: true,
@@ -59,26 +59,16 @@ export const aiLimits = {
   timeoutMs: 30000,
 } as const;
 
+/** Escopo oficial do produto: só estes 5 conteúdos. */
 export const categoriesSeed = [
-  { id: "history", name: "História", icon: "monument", color: "#C4A574" },
-  { id: "geography", name: "Geografia", icon: "globe", color: "#6FA8C4" },
-  { id: "science", name: "Ciência", icon: "flask", color: "#7D9B8A" },
-  { id: "biology", name: "Biologia", icon: "leaf", color: "#6FAF8A" },
-  { id: "physics", name: "Física", icon: "atom", color: "#8A9BC4" },
-  { id: "chemistry", name: "Química", icon: "beaker", color: "#C48A6F" },
+  { id: "sports", name: "Esporte", icon: "trophy", color: "#7DC48A" },
+  { id: "politics", name: "Política", icon: "news", color: "#C48A8A" },
   { id: "math", name: "Matemática", icon: "sigma", color: "#A08AC4" },
-  { id: "technology", name: "Tecnologia", icon: "cpu", color: "#74B0C4" },
-  { id: "literature", name: "Literatura", icon: "book", color: "#C4A08A" },
-  { id: "philosophy", name: "Filosofia", icon: "thought", color: "#9B8AC4" },
-  { id: "arts", name: "Artes", icon: "palette", color: "#C47D9B" },
-  { id: "music", name: "Música", icon: "note", color: "#C4B06F" },
-  { id: "cinema", name: "Cinema", icon: "film", color: "#8AC4B0" },
-  { id: "sports", name: "Esportes", icon: "trophy", color: "#7DC48A" },
-  { id: "astronomy", name: "Astronomia", icon: "stars", color: "#6F8AC4" },
-  { id: "economy", name: "Economia", icon: "chart", color: "#C4A06F" },
-  { id: "general", name: "Cultura geral", icon: "compass", color: "#A0C48A" },
-  { id: "current", name: "Atualidades", icon: "news", color: "#C48A8A" },
+  { id: "geography", name: "Geografia", icon: "globe", color: "#6FA8C4" },
+  { id: "history", name: "História", icon: "monument", color: "#C4A574" },
 ] as const;
+
+export const ALLOWED_CATEGORY_IDS = categoriesSeed.map((c) => c.id);
 
 export function assertProductionSafe(env: AppEnv, opts: {
   paymentProvider: string;

@@ -6,7 +6,7 @@ import {
   submitLocalAnswer,
   type LocalSession,
 } from "../services/quizSession";
-import { Button, Card, Page } from "../components/ui";
+import { Button, Page } from "../components/ui";
 
 export function QuizPlayPage() {
   const { sessionId = "" } = useParams();
@@ -19,7 +19,7 @@ export function QuizPlayPage() {
     const s = getSession(sessionId);
     setSession(s);
     if (s?.status === "COMPLETED") {
-      nav(`/app/quiz/${sessionId}/conclusao`, { replace: true });
+      nav(`/quiz/${sessionId}/conclusao`, { replace: true });
     }
   }, [sessionId, nav]);
 
@@ -47,54 +47,68 @@ export function QuizPlayPage() {
       setSelected(null);
       setSession({ ...updated });
       if (updated.status === "COMPLETED") {
-        nav(`/app/quiz/${sessionId}/conclusao`);
+        nav(`/quiz/${sessionId}/conclusao`);
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Erro");
     }
   }
 
+  const pct = Math.round((current.index / current.total) * 100);
+
   return (
-    <Page title={current.phase === "bonus" ? "Desafio bônus" : "Quiz"}>
-      <Card>
-        <p style={{ color: "var(--qi-copper)" }}>
-          {current.phase === "bonus" ? "Órbita bônus" : "Categoria"} · {current.index}/{current.total}
-        </p>
-        <h2 style={{ fontSize: "1.35rem" }}>{current.question.question}</h2>
-        <div style={{ display: "grid", gap: 10 }}>
-          {current.question.options.map((opt) => {
-            const active = selected === opt.id;
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => setSelected(opt.id)}
-                style={{
-                  textAlign: "left",
-                  minHeight: 48,
-                  padding: "0.85rem 1rem",
-                  borderRadius: 12,
-                  border: active
-                    ? "1px solid var(--qi-copper)"
-                    : "1px solid rgba(196,165,116,0.25)",
-                  background: active ? "rgba(196,165,116,0.12)" : "rgba(0,0,0,0.2)",
-                  color: "var(--qi-paper)",
-                  cursor: "pointer",
-                }}
-              >
-                <strong style={{ marginRight: 8 }}>{opt.id.toUpperCase()}.</strong>
-                {opt.text}
-              </button>
-            );
-          })}
+    <Page>
+      <div className="qi-quiz-stage">
+        <div className="qi-quiz-progress">
+          <span>
+            {current.phase === "bonus" ? "Bônus" : "Pergunta"} {current.index} de {current.total}
+          </span>
+          <div className="qi-quiz-progress-bar" aria-hidden>
+            <span style={{ width: `${pct}%` }} />
+          </div>
+          <span className="qi-pill" style={{ background: "rgba(255,255,255,0.2)", color: "#fff" }}>
+            {current.phase === "bonus" ? "ÓRBITA" : "ATLAS"}
+          </span>
         </div>
-        {error ? <p style={{ color: "var(--qi-danger)" }}>{error}</p> : null}
-        <div style={{ marginTop: 16 }}>
-          <Button disabled={!selected} onClick={confirm}>
-            Confirmar resposta
-          </Button>
+
+        <div style={{ padding: "1.35rem 1.25rem 1.5rem" }}>
+          <p className="qi-serif" style={{ fontSize: "1.05rem", color: "var(--qi-muted)", marginBottom: 8 }}>
+            {current.phase === "bonus"
+              ? "Desafio bônus · performance aprofundada"
+              : "Qual alternativa mais te caracteriza neste domínio?"}
+          </p>
+          <h2 className="qi-display" style={{ fontSize: "clamp(1.35rem, 3vw, 1.85rem)", marginBottom: 18 }}>
+            {current.question.question}
+          </h2>
+
+          <div style={{ display: "grid", gap: 10 }}>
+            {current.question.options.map((opt) => {
+              const active = selected === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={`qi-option${active ? " is-active" : ""}`}
+                  onClick={() => setSelected(opt.id)}
+                >
+                  <strong style={{ marginRight: 8, color: "var(--qi-accent-strong)" }}>
+                    {opt.id.toUpperCase()}.
+                  </strong>
+                  {opt.text}
+                </button>
+              );
+            })}
+          </div>
+
+          {error ? <p style={{ color: "var(--qi-danger)", marginTop: 12 }}>{error}</p> : null}
+
+          <div style={{ marginTop: 18 }}>
+            <Button disabled={!selected} onClick={confirm} style={{ width: "100%" }}>
+              Confirmar resposta
+            </Button>
+          </div>
         </div>
-      </Card>
+      </div>
     </Page>
   );
 }

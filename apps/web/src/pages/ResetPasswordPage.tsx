@@ -30,17 +30,7 @@ export function ResetPasswordPage() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              style={{
-                display: "block",
-                width: "100%",
-                marginTop: 6,
-                minHeight: 44,
-                borderRadius: 10,
-                border: "1px solid rgba(196,165,116,0.35)",
-                background: "#0E1412",
-                color: "var(--qi-paper)",
-                padding: "0.55rem 0.75rem",
-              }}
+              className="qi-field"
             />
           </label>
           {msg ? <p>{msg}</p> : null}
