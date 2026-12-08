@@ -60,7 +60,20 @@ export function CheckoutPage() {
             {paying ? "Processando…" : `Pagar ${price} e ver resultado`}
           </Button>
         ) : (
-          <p style={{ color: "var(--qi-success)" }}>Pagamento simulado aprovado. Abrindo relatório…</p>
+          <div className="qi-checkout-success">
+            <div className="qi-checkout-success-icon" aria-hidden>
+              ✓
+            </div>
+            <p
+              className="qi-display"
+              style={{ margin: "0 0 0.35rem", fontSize: "1.35rem", color: "var(--qi-accent)" }}
+            >
+              Pagamento aprovado
+            </p>
+            <p className="qi-serif" style={{ margin: 0, fontSize: "1.1rem" }}>
+              Abrindo seu atlas completo…
+            </p>
+          </div>
         )}
 
         <p style={{ marginTop: 16, marginBottom: 0 }}>
