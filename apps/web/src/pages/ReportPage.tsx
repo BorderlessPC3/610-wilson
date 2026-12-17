@@ -1,21 +1,30 @@
-import { useEffect, useState } from "react";
-import { Link, Navigate, useParams } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
+import { Link, Navigate, useNavigate, useParams } from "react-router-dom";
 import { categoriesSeed } from "@qi/config";
+import { VipInviteModal } from "../components/VipInviteModal";
+import { noteQuizScore } from "../services/attemptGate";
 import { canAccessReport, useAuth } from "../services/auth";
-import { buildProtectedResult, getSession } from "../services/quizSession";
+import { acceptVip, settleVipBet } from "../services/payments";
+import { buildProtectedResult, getSession, markVipBetSettled } from "../services/quizSession";
+import { useVipAccess, writeVipAccepted } from "../services/vipAccess";
 import { Button, Page } from "../components/ui";
 
 type ReportPayload = Awaited<ReturnType<typeof buildProtectedResult>>;
 
 export function ReportPage() {
   const { sessionId = "" } = useParams();
-  const { entitlement, user } = useAuth();
+  const { entitlement, user, refreshEntitlement, loading: authLoading } = useAuth();
+  const nav = useNavigate();
   const session = getSession(sessionId);
   const ownerKey = user?.uid ?? session?.userId ?? null;
   const entitled = canAccessReport(entitlement, sessionId, ownerKey);
   const [payload, setPayload] = useState<ReportPayload | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [inviteOpen, setInviteOpen] = useState(false);
+  const grantStarted = useRef(false);
+  const [prize, setPrize] = useState<string>("");
+  const vip = useVipAccess();
 
   useEffect(() => {
     if (!entitled || !session || session.status !== "COMPLETED") {
@@ -39,6 +48,73 @@ export function ReportPage() {
       cancelled = true;
     };
   }, [entitled, sessionId, session?.status, session?.source]);
+
+  useEffect(() => {
+    if (!payload || !session) return;
+    noteQuizScore(session.id, payload.result.correctCount);
+  }, [payload, session]);
+
+  useEffect(() => {
+    if (!payload || !session || !user) return;
+    if (!session.vipBet || session.vipBet.settled || !session.answerSeal) return;
+    let cancelled = false;
+    void settleVipBet({
+      orderId: session.vipBet.orderId,
+      answerSeal: session.answerSeal,
+      answers: session.answers.map((a) => ({
+        questionId: a.questionId,
+        selectedOptionId: a.selectedOptionId,
+      })),
+    })
+      .then((res) => {
+        if (cancelled) return;
+        markVipBetSettled(session.id);
+        const label =
+          res.multiplier > 0
+            ? `Aposta liquidada: ${res.correct} acertos, ${res.multiplier}x, prêmio R$ ${res.prizeReais.toFixed(2).replace(".", ",")}. Saldo VIP R$ ${res.balanceReais.toFixed(2).replace(".", ",")}.`
+            : `Aposta encerrada com ${res.correct} acertos. Abaixo de 8 o valor não volta.`;
+        setPrize(label);
+      })
+      .catch((err) => {
+        if (!cancelled) setPrize(err instanceof Error ? err.message : "Falha ao liquidar a aposta");
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [payload, session, user]);
+
+  // 8 ou mais acertos libera o VIP direto. O parabéns aparece só na primeira liberação.
+  useEffect(() => {
+    if (!payload || !session || !user || session.vipBet || !session.answerSeal) return;
+    if (payload.result.correctCount < 8) return;
+    if (!vip.ready || vip.accepted || grantStarted.current) return;
+    grantStarted.current = true;
+    void acceptVip({
+      answerSeal: session.answerSeal,
+      answers: session.answers.map((a) => ({
+        questionId: a.questionId,
+        selectedOptionId: a.selectedOptionId,
+      })),
+    })
+      .then(async (res) => {
+        writeVipAccepted(true);
+        vip.setAccepted(true);
+        await refreshEntitlement();
+        if (!res.alreadyAccepted) window.setTimeout(() => setInviteOpen(true), 3000);
+      })
+      .catch((err) => {
+        setPrize(err instanceof Error ? err.message : "Não foi possível liberar o VIP");
+      });
+  }, [payload, session, user, vip, refreshEntitlement]);
+
+  // Ao recarregar a página o login ainda está carregando: não decidir o acesso antes disso.
+  if (authLoading) {
+    return (
+      <Page>
+        <p>Carregando…</p>
+      </Page>
+    );
+  }
 
   if (!entitled) {
     return <Navigate to={`/quiz/${sessionId}/conclusao`} replace />;
@@ -95,6 +171,7 @@ export function ReportPage() {
         <p className="qi-serif qi-report-lead">
           Pagamento confirmado. Aqui está o desempenho completo desta sessão.
         </p>
+        {prize ? <p className="qi-report-ai-note">{prize}</p> : null}
 
         <div className="qi-report-score-row">
           <div className="qi-report-ring" style={ringStyle}>
@@ -178,6 +255,11 @@ export function ReportPage() {
           Voltar ao início
         </Link>
       </div>
+      <VipInviteModal
+        open={inviteOpen}
+        onClose={() => setInviteOpen(false)}
+        onGo={() => nav("/vip")}
+      />
     </Page>
   );
 }

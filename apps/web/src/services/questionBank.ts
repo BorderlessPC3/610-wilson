@@ -19,11 +19,36 @@ export type PublicQuestion = Omit<PrivateQuestion, "correctOptionId" | "explanat
 
 const all = questionsFixture.questions as PrivateQuestion[];
 
+function toPublic(q: PrivateQuestion): PublicQuestion {
+  const { correctOptionId: _c, explanation: _e, ...pub } = q;
+  return pub;
+}
+
 export function listPublicByCategory(categoryId: string, count: number): PublicQuestion[] {
-  return all
-    .filter((q) => q.categoryId === categoryId)
-    .slice(0, count)
-    .map(({ correctOptionId: _c, explanation: _e, ...pub }) => pub);
+  return all.filter((q) => q.categoryId === categoryId).slice(0, count).map(toPublic);
+}
+
+/** Mistura as categorias oficiais, sem repetir id. */
+export function listPublicMixed(count: number): PublicQuestion[] {
+  const cats = ["sports", "politics", "math", "geography", "history"];
+  const buckets = cats.map((id) => all.filter((q) => q.categoryId === id));
+  const picked: PrivateQuestion[] = [];
+  let round = 0;
+  while (picked.length < count) {
+    let added = false;
+    for (const bucket of buckets) {
+      const q = bucket[round];
+      if (!q) continue;
+      if (!picked.some((p) => p.id === q.id)) {
+        picked.push(q);
+        added = true;
+      }
+      if (picked.length >= count) break;
+    }
+    if (!added) break;
+    round += 1;
+  }
+  return picked.map(toPublic);
 }
 
 export function listBonusPublic(primaryCategoryId: string, count: number): PublicQuestion[] {

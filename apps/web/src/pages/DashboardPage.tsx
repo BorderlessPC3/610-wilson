@@ -5,7 +5,7 @@ import { listUserSessions } from "../services/quizSession";
 import { AiDevNotice, Button, Card, Page } from "../components/ui";
 
 export function DashboardPage() {
-  const { user, entitlement } = useAuth();
+  const { user } = useAuth();
   const sessions = user ? listUserSessions(user.uid) : [];
   const completed = sessions.filter((s) => s.status === "COMPLETED").length;
   const cats = new Set(sessions.map((s) => s.categoryId)).size;
@@ -17,11 +17,7 @@ export function DashboardPage() {
           <h2 style={{ fontSize: "1.2rem" }}>Participação</h2>
           <p>Sessões concluídas: {completed}</p>
           <p>Categorias exploradas: {cats}</p>
-          {!entitlement.premium ? (
-            <p style={{ opacity: 0.8 }}>Indicadores de desempenho ficam no relatório Premium.</p>
-          ) : (
-            <p style={{ color: "var(--qi-progress)" }}>Premium ativo (demonstração ou assinatura).</p>
-          )}
+          <p style={{ opacity: 0.8 }}>12 perguntas, 13 segundos, sem bloco geral no final.</p>
         </Card>
         <Card>
           <h2 style={{ fontSize: "1.2rem" }}>Começar</h2>
@@ -29,9 +25,8 @@ export function DashboardPage() {
             <Button>Novo quiz</Button>
           </Link>
           <div style={{ marginTop: 12, display: "flex", gap: 8, flexWrap: "wrap" }}>
-            <Link to="/app/mapa">Atlas</Link>
+            <Link to="/quiz/setup?category=all">Todos os temas</Link>
             <Link to="/app/historico">Histórico</Link>
-            <Link to="/app/assinatura">Assinatura</Link>
           </div>
         </Card>
       </div>

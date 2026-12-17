@@ -1,8 +1,11 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { productsSimulated } from "@qi/config";
 import { Button } from "./ui";
-import { setPendingUnlockSession } from "../services/localEntitlements";
+import {
+  setPendingUnlockAmountReais,
+  setPendingUnlockSession,
+} from "../services/localEntitlements";
+import { formatUnlockAmountBRL, unlockAmountReais } from "../services/reportPricing";
 import { useAuth } from "../services/auth";
 
 const TEASERS = [
@@ -32,10 +35,7 @@ type Props = {
 export function UnlockResultModal({ sessionId, open, onClose }: Props) {
   const { user } = useAuth();
   const [slide, setSlide] = useState(0);
-  const price = (productsSimulated.reportOneShot.priceCents / 100).toLocaleString("pt-BR", {
-    style: "currency",
-    currency: "BRL",
-  });
+  const priceLabel = formatUnlockAmountBRL(unlockAmountReais());
 
   useEffect(() => {
     if (!open) return;
@@ -54,7 +54,9 @@ export function UnlockResultModal({ sessionId, open, onClose }: Props) {
     : `/cadastro?next=${encodeURIComponent(checkoutPath)}`;
 
   function onCta() {
-    setPendingUnlockSession(sessionId);
+    const reais = unlockAmountReais();
+    setPendingUnlockAmountReais(reais);
+    setPendingUnlockSession(sessionId, reais);
   }
 
   return (
@@ -92,9 +94,9 @@ export function UnlockResultModal({ sessionId, open, onClose }: Props) {
           </p>
           <p style={{ marginBottom: 6 }}>{current.blurb}</p>
           <p style={{ marginBottom: 16 }}>
-            Desbloqueie o relatório completo por{" "}
-            <strong style={{ color: "var(--qi-coral)", fontSize: "1.25rem" }}>{price}</strong>
-            <span style={{ color: "var(--qi-muted)" }}> · pagamento único</span>
+            Desbloqueie o relatório do primeiro quiz por{" "}
+            <strong style={{ color: "var(--qi-coral)", fontSize: "1.25rem" }}>{priceLabel}</strong>
+            <span style={{ color: "var(--qi-muted)" }}> · Pix</span>
           </p>
 
           <div className="qi-unlock-dots" aria-hidden>
@@ -110,17 +112,17 @@ export function UnlockResultModal({ sessionId, open, onClose }: Props) {
 
           <Link to={ctaTo} onClick={onCta} style={{ textDecoration: "none" }}>
             <Button variant="coral" style={{ width: "100%", minHeight: 52, fontSize: "1.05rem" }}>
-              Quero ver meu resultado · {price}
+              Quero ver meu resultado · {priceLabel}
             </Button>
           </Link>
 
           {!user ? (
             <p style={{ marginTop: 12, marginBottom: 0, textAlign: "center", fontSize: "0.9rem" }}>
-              Na próxima etapa você cria uma conta gratuita para concluir o pagamento.
+              Na próxima etapa você cria uma conta gratuita para pagar o Pix.
             </p>
           ) : (
             <p style={{ marginTop: 12, marginBottom: 0, textAlign: "center", fontSize: "0.9rem" }}>
-              Você já está logado. Vamos ao checkout simulado.
+              Você já está logado. Vamos ao Pix para desbloquear.
             </p>
           )}
 

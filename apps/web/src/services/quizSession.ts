@@ -1,17 +1,45 @@
 import { ALLOWED_CATEGORY_IDS, scoringConfig } from "@qi/config";
 import type { SessionStatus } from "@qi/contracts";
 import { scoreSession, transition, type AnswerRecord } from "@qi/domain";
-import {
-  getPrivateByIds,
-  getPublic,
-  listBonusPublic,
-  listPublicByCategory,
-  type PublicQuestion,
-} from "./questionBank";
+import { getPrivateByIds, getPublic, type PublicQuestion } from "./questionBank";
+
+export const ALL_THEMES_ID = "all";
 
 function assertAllowedCategory(categoryId: string): string {
+  if (categoryId === ALL_THEMES_ID) return categoryId;
   if ((ALLOWED_CATEGORY_IDS as readonly string[]).includes(categoryId)) return categoryId;
-  throw new Error("Categoria fora do escopo oficial (esporte, política, matemática, geografia, história)");
+  throw new Error("Categoria fora do escopo oficial (esporte, política, matemática, geografia, história ou todos)");
+}
+
+export function feedbackForCorrectCount(correct: number): { label: string; message: string } {
+  if (correct >= 11) {
+    return {
+      label: "Excepcional",
+      message: "11 a 12 acertos. Você fechou a rodada no nível mais alto.",
+    };
+  }
+  if (correct === 10) {
+    return {
+      label: "Excelente",
+      message: "10 acertos. Leitura precisa e consistente.",
+    };
+  }
+  if (correct === 9) {
+    return {
+      label: "Muito bom",
+      message: "9 acertos. Muito perto do excelente.",
+    };
+  }
+  if (correct === 8) {
+    return {
+      label: "Bom",
+      message: "8 acertos. Boa base nesta rodada.",
+    };
+  }
+  return {
+    label: "Em construção",
+    message: `${correct} acertos. O selo Bom começa em 8.`,
+  };
 }
 
 export type LocalSession = {
@@ -33,6 +61,7 @@ export type LocalSession = {
   /** Pacote selado com gabarito (só a API Vercel abre) */
   answerSeal?: string;
   source?: "fixture" | "ai";
+  vipBet?: { orderId: string; amountReais: number; settled?: boolean };
   result?: ReturnType<typeof scoreSession>;
   scoredDetails?: Array<{
     questionId: string;
@@ -62,73 +91,110 @@ function saveAll(data: Record<string, LocalSession>) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
 }
 
-function createFixtureSession(userId: string, categoryId: string): LocalSession {
-  categoryId = assertAllowedCategory(categoryId);
-  const main = listPublicByCategory(categoryId, scoringConfig.mainQuestions);
-  const bonus = listBonusPublic(categoryId, scoringConfig.bonusQuestions);
-  if (main.length < scoringConfig.mainQuestions) {
-    throw new Error("Perguntas insuficientes na categoria");
+async function fetchStartQuizPayload(categoryId: string, ease: boolean): Promise<{
+  questions: PublicQuestion[];
+  mainQuestionIds: string[];
+  answerSeal?: string;
+}> {
+  const res = await fetch(`${AI_URL}/api/start-quiz`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      categoryId,
+      mainCount: scoringConfig.mainQuestions,
+          bonusCount: 0,
+          ease,
+        }),
+  });
+  let data: Record<string, unknown>;
+  try {
+    data = (await res.json()) as Record<string, unknown>;
+  } catch {
+    throw new Error("bad_json");
   }
+  if (!res.ok) {
+    throw new Error(String(data.detail || data.error || `HTTP ${res.status}`));
+  }
+  if (categoryId === ALL_THEMES_ID && data.categoryId !== ALL_THEMES_ID) {
+    throw new Error("api_missing_all_themes");
+  }
+
+  const rawQuestions = (data.questions ?? []) as PublicQuestion[];
+  const byId = new Map(rawQuestions.map((q) => [q.id, q]));
+  // Confia na dedupe do backend: só monta pelo id (sem filtrar por similaridade no cliente).
+  const mainQuestionIds = ((data.mainQuestionIds ?? []) as string[])
+    .filter((id) => byId.has(id))
+    .slice(0, scoringConfig.mainQuestions);
+
+  if (mainQuestionIds.length < scoringConfig.mainQuestions) {
+    throw new Error(`short_pack:${mainQuestionIds.length}`);
+  }
+
   return {
-    id: crypto.randomUUID(),
-    userId,
-    categoryId,
-    status: transition("CREATED", "CATEGORY_IN_PROGRESS"),
-    mainQuestionIds: main.map((q) => q.id),
-    bonusQuestionIds: bonus.map((q) => q.id),
-    answers: [],
-    createdAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
-    source: "fixture",
+    questions: mainQuestionIds.map((id) => byId.get(id)!),
+    mainQuestionIds,
+    answerSeal: typeof data.answerSeal === "string" ? data.answerSeal : undefined,
   };
 }
 
-/** Cria sessão: tenta IA na Vercel; se falhar, usa banco editorial-demo. */
-export async function createSession(userId: string, categoryId: string): Promise<LocalSession> {
+/** Cria sessão só com perguntas da IA. Sem fallback para fixture/demo. */
+export async function createSession(
+  userId: string,
+  categoryId: string,
+  opts?: { ease?: boolean; vipBet?: { orderId: string; amountReais: number } },
+): Promise<LocalSession> {
   categoryId = assertAllowedCategory(categoryId);
-  let session: LocalSession;
+  const ease = Boolean(opts?.ease);
 
-  if (AI_URL) {
+  if (!AI_URL) {
+    throw new Error(
+      "API de perguntas não configurada. Não é possível iniciar o quiz sem a IA.",
+    );
+  }
+
+  const maxAttempts = 3;
+  let lastErr: unknown;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
     try {
-      const res = await fetch(`${AI_URL}/api/start-quiz`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          categoryId,
-          // lotes menores = mais chance de caber no timeout Hobby
-          mainCount: 5,
-          bonusCount: 3,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.detail || data.error || `HTTP ${res.status}`);
-      const questions = (data.questions ?? []) as PublicQuestion[];
-      session = {
+      const payload = await fetchStartQuizPayload(categoryId, ease);
+      const session: LocalSession = {
         id: crypto.randomUUID(),
         userId,
         categoryId,
         status: transition("CREATED", "CATEGORY_IN_PROGRESS"),
-        mainQuestionIds: data.mainQuestionIds ?? [],
-        bonusQuestionIds: data.bonusQuestionIds ?? [],
+        mainQuestionIds: payload.mainQuestionIds,
+        bonusQuestionIds: [],
         answers: [],
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString(),
-        questions,
-        answerSeal: data.answerSeal,
+        questions: payload.questions,
+        answerSeal: payload.answerSeal,
         source: "ai",
+        vipBet: opts?.vipBet,
       };
+      const all = loadAll();
+      all[session.id] = session;
+      saveAll(all);
+      return session;
     } catch (err) {
-      console.warn("IA start-quiz falhou, usando fixture:", err);
-      session = createFixtureSession(userId, categoryId);
+      lastErr = err;
+      console.warn(`start-quiz tentativa ${attempt}/${maxAttempts} falhou`, err);
     }
-  } else {
-    session = createFixtureSession(userId, categoryId);
   }
 
+  console.error("start-quiz esgotou tentativas", lastErr);
+  throw new Error(
+    "Não foi possível montar as 12 perguntas agora. Aguarde um instante e tente novamente.",
+  );
+}
+
+export function markVipBetSettled(sessionId: string) {
   const all = loadAll();
-  all[session.id] = session;
+  const session = all[sessionId];
+  if (!session?.vipBet) return;
+  session.vipBet.settled = true;
+  all[sessionId] = session;
   saveAll(all);
-  return session;
 }
 
 export function getSession(id: string): LocalSession | null {
@@ -210,6 +276,9 @@ export function submitLocalAnswer(
     const answered = session.answers.filter((a) => !a.isBonus).length;
     if (answered >= session.mainQuestionIds.length) {
       session.status = transition("CATEGORY_IN_PROGRESS", "BONUS_IN_PROGRESS");
+      if (session.bonusQuestionIds.length === 0) {
+        session.status = transition("BONUS_IN_PROGRESS", "COMPLETED");
+      }
     }
   } else if (session.status === "BONUS_IN_PROGRESS") {
     const answered = session.answers.filter((a) => a.isBonus).length;

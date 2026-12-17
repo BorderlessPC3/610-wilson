@@ -1,13 +1,11 @@
 import { Link, useParams } from "react-router-dom";
-import { productsSimulated } from "@qi/config";
+import { reportUnlockPricing } from "@qi/config";
 import { Button, Card, Page } from "../components/ui";
+import { formatUnlockAmountBRL } from "../services/reportPricing";
 
 export function PaywallPage() {
   const { sessionId = "" } = useParams();
-  const price = (productsSimulated.reportOneShot.priceCents / 100).toLocaleString("pt-BR", {
-    style: "currency",
-    currency: "BRL",
-  });
+  const price = formatUnlockAmountBRL(reportUnlockPricing.fixedReais);
 
   return (
     <Page title="Desbloquear relatório">
@@ -17,15 +15,11 @@ export function PaywallPage() {
           desempenho por dificuldade e recomendações de estudo.
         </p>
         <p>
-          Valor simulado do relatório avulso: <strong>{price}</strong>. Não exibimos resultados
-          pessoais inventados nem percentis sem base metodológica.
+          Valor do primeiro quiz: <strong>{price}</strong> via Pix.
         </p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
           <Link to={`/quiz/${sessionId}/checkout`}>
-            <Button>Desbloquear por R$&nbsp;19,90</Button>
-          </Link>
-          <Link to="/planos">
-            <Button variant="ghost">Ver Premium</Button>
+            <Button>Pagar {price} e desbloquear</Button>
           </Link>
         </div>
       </Card>

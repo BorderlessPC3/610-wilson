@@ -13,20 +13,39 @@ export const scoringConfig = {
   bonusMultiplier: 1.5,
   credits: { easy: 1, medium: 2, hard: 3 },
   domainGoalCredits: 100,
-  mainQuestions: 10,
-  bonusQuestions: 5,
+  mainQuestions: 12,
+  bonusQuestions: 0,
+  secondsPerQuestion: 13,
+  /** Nos últimos segundos o timer fica vermelho e a tela pisca. */
+  urgentSeconds: 3,
   optionsPerQuestion: 4,
   resumeWindowHours: 24,
   minEvidenceAnswers: 5,
+} as const;
+
+/** Desbloqueio do primeiro quiz (relatório inicial): preço fixo. */
+export const reportUnlockPricing = {
+  fixedReais: 7.9,
+  minReais: 7.9,
+  maxReais: 7.9,
+  defaultReais: 7.9,
+  currency: "BRL",
+} as const;
+
+/** Área VIP: apostas e saque do saldo. Mesmos limites validados nas Functions. */
+export const vipConfig = {
+  minBetReais: 20,
+  maxBetReais: 120,
+  minWithdrawReais: 20,
 } as const;
 
 export const productsSimulated = {
   reportOneShot: {
     id: "report_oneshot",
     name: "Relatório individual",
-    priceCents: 1990,
+    priceCents: 790,
     currency: "BRL",
-    simulated: true,
+    simulated: false,
   },
   premiumMonthly: {
     id: "premium_monthly",
@@ -47,7 +66,7 @@ export const productsSimulated = {
 export const featureFlags = {
   aiGenerationEnabled: true,
   aiGenerationNotice: true,
-  paymentsSimulated: true,
+  paymentsSimulated: false,
   demoBanner: true,
   gamificationParticipationOnlyForFree: true,
 } as const;

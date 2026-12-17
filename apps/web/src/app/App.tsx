@@ -2,9 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import { AppShell } from "../components/AppShell";
 import { useAuth } from "../services/auth";
 import { LandingPage } from "../pages/LandingPage";
-import { HowItWorksPage } from "../pages/HowItWorksPage";
 import { CategoriesPage } from "../pages/CategoriesPage";
-import { PlansPage } from "../pages/PlansPage";
 import { FaqPage } from "../pages/FaqPage";
 import { LoginPage } from "../pages/LoginPage";
 import { RegisterPage } from "../pages/RegisterPage";
@@ -26,6 +24,8 @@ import { AchievementsPage } from "../pages/AchievementsPage";
 import { SettingsPage } from "../pages/SettingsPage";
 import { SubscriptionPage } from "../pages/SubscriptionPage";
 import { AdminPage } from "../pages/AdminPage";
+import { VipPage } from "../pages/VipPage";
+import { VipCreditPage } from "../pages/VipCreditPage";
 
 function Private({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
@@ -46,9 +46,11 @@ export function App() {
     <AppShell>
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/como-funciona" element={<HowItWorksPage />} />
+        <Route path="/como-funciona" element={<Navigate to="/" replace />} />
         <Route path="/categorias" element={<CategoriesPage />} />
-        <Route path="/planos" element={<PlansPage />} />
+        <Route path="/vip" element={<VipPage />} />
+        <Route path="/vip/credito" element={<VipCreditPage />} />
+        <Route path="/planos" element={<Navigate to="/" replace />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/cadastro" element={<RegisterPage />} />

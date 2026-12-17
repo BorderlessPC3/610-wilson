@@ -12,9 +12,40 @@
     }
   ],
   "hosting": {
+    "site": "purequiz",
     "public": "apps/web/dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-    "rewrites": [{ "source": "**", "destination": "/index.html" }],
+    "rewrites": [
+      {
+        "source": "/api/start-quiz",
+        "function": {
+          "functionId": "startQuiz",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/score-quiz",
+        "function": {
+          "functionId": "scoreQuiz",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/generate-questions",
+        "function": {
+          "functionId": "generateQuestions",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/api/asaas-webhook",
+        "function": {
+          "functionId": "asaasWebhook",
+          "region": "us-central1"
+        }
+      },
+      { "source": "**", "destination": "/index.html" }
+    ],
     "headers": [
       {
         "source": "**",

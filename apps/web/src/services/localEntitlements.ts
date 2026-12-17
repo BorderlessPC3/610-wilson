@@ -38,9 +38,13 @@ export function claimGuestOneShots(userId: string) {
 }
 
 const PENDING_KEY = "qi.pendingUnlockSession";
+const PENDING_AMOUNT_KEY = "qi.pendingUnlockAmountReais";
 
-export function setPendingUnlockSession(sessionId: string) {
+export function setPendingUnlockSession(sessionId: string, amountReais?: number) {
   localStorage.setItem(PENDING_KEY, sessionId);
+  if (typeof amountReais === "number" && Number.isFinite(amountReais)) {
+    localStorage.setItem(PENDING_AMOUNT_KEY, String(amountReais));
+  }
 }
 
 export function consumePendingUnlockSession(): string | null {
@@ -51,4 +55,21 @@ export function consumePendingUnlockSession(): string | null {
 
 export function peekPendingUnlockSession(): string | null {
   return localStorage.getItem(PENDING_KEY);
+}
+
+export function setPendingUnlockAmountReais(amountReais: number) {
+  localStorage.setItem(PENDING_AMOUNT_KEY, String(amountReais));
+}
+
+export function peekPendingUnlockAmountReais(): number | null {
+  const raw = localStorage.getItem(PENDING_AMOUNT_KEY);
+  if (raw == null) return null;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
+}
+
+export function consumePendingUnlockAmountReais(): number | null {
+  const n = peekPendingUnlockAmountReais();
+  localStorage.removeItem(PENDING_AMOUNT_KEY);
+  return n;
 }

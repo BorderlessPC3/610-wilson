@@ -60,11 +60,11 @@ export function AdminPage() {
       <AiDevNotice />
       <div style={{ display: "grid", gap: 12, marginTop: 12 }}>
         <Card>
-          <h2 style={{ fontSize: "1.15rem" }}>Gerar perguntas (Vercel + OpenAI)</h2>
+          <h2 style={{ fontSize: "1.15rem" }}>Gerar perguntas (Firebase Functions + OpenAI)</h2>
           <p>
-            Sem Blaze no Firebase: a IA roda em{" "}
-            <a href={AI_URL || "https://quiz-intelligence-ai.vercel.app"} target="_blank" rel="noreferrer">
-              {AI_URL || "quiz-intelligence-ai.vercel.app"}
+            IA no Blaze do projeto, via{" "}
+            <a href={AI_URL || "https://purequiz.web.app"} target="_blank" rel="noreferrer">
+              {AI_URL || "purequiz.web.app"}
             </a>
             . Flag aiGenerationEnabled = {String(featureFlags.aiGenerationEnabled)}.
           </p>

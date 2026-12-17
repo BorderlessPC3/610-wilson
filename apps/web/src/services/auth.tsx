@@ -17,6 +17,8 @@ import { auth, db } from "./firebase";
 
 export type EntitlementInfo = {
   premium: boolean;
+  /** Quem já tem a Área VIP vê qualquer resultado sem pagar os R$ 7,90. */
+  vip: boolean;
   oneShotSessionIds: string[];
   source: "seed" | "firestore" | "none";
 };
@@ -27,7 +29,7 @@ type AuthContextValue = {
   isAdmin: boolean;
   entitlement: EntitlementInfo;
   refreshEntitlement: () => Promise<void>;
-  register: (email: string, password: string, name: string) => Promise<void>;
+  register: (email: string, password: string, name: string, city: string) => Promise<void>;
   login: (email: string, password: string) => Promise<void>;
   logout: () => Promise<void>;
   resetPassword: (email: string) => Promise<void>;
@@ -40,7 +42,14 @@ const ADMIN_EMAIL = (import.meta.env.VITE_ADMIN_EMAIL ?? "admin@quizintelligence
 
 async function loadEntitlement(user: User): Promise<EntitlementInfo> {
   if (user.email?.toLowerCase() === DEMO_EMAIL) {
-    return { premium: true, oneShotSessionIds: [], source: "seed" };
+    return { premium: true, vip: false, oneShotSessionIds: [], source: "seed" };
+  }
+  let vip = false;
+  try {
+    const userSnap = await getDoc(doc(db, "users", user.uid));
+    vip = userSnap.data()?.vipAccepted === true;
+  } catch {
+    // rules may deny; treat as not VIP
   }
   try {
     const snap = await getDoc(doc(db, "entitlements", user.uid));
@@ -51,6 +60,7 @@ async function loadEntitlement(user: User): Promise<EntitlementInfo> {
       };
       return {
         premium: Boolean(data.premiumActive),
+        vip,
         oneShotSessionIds: data.oneShotSessionIds ?? [],
         source: "firestore",
       };
@@ -58,7 +68,7 @@ async function loadEntitlement(user: User): Promise<EntitlementInfo> {
   } catch {
     // rules may deny; treat as free
   }
-  return { premium: false, oneShotSessionIds: [], source: "none" };
+  return { premium: false, vip, oneShotSessionIds: [], source: "none" };
 }
 
 export function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -67,13 +77,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [isAdmin, setIsAdmin] = useState(false);
   const [entitlement, setEntitlement] = useState<EntitlementInfo>({
     premium: false,
+    vip: false,
     oneShotSessionIds: [],
     source: "none",
   });
 
   const refreshEntitlement = async () => {
     if (!auth.currentUser) {
-      setEntitlement({ premium: false, oneShotSessionIds: [], source: "none" });
+      setEntitlement({ premium: false, vip: false, oneShotSessionIds: [], source: "none" });
       return;
     }
     setEntitlement(await loadEntitlement(auth.currentUser));
@@ -89,7 +100,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         setEntitlement(await loadEntitlement(u));
       } else {
         setIsAdmin(false);
-        setEntitlement({ premium: false, oneShotSessionIds: [], source: "none" });
+        setEntitlement({ premium: false, vip: false, oneShotSessionIds: [], source: "none" });
       }
       setLoading(false);
     });
@@ -102,12 +113,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       isAdmin,
       entitlement,
       refreshEntitlement,
-      async register(email, password, name) {
+      async register(email, password, name, city) {
         const cred = await createUserWithEmailAndPassword(auth, email, password);
         await updateProfile(cred.user, { displayName: name });
         await setDoc(doc(db, "users", cred.user.uid), {
           email,
           displayName: name,
+          city: city.trim(),
           createdAt: new Date().toISOString(),
           role: "user",
         });
@@ -139,7 +151,7 @@ export function canAccessReport(
   sessionId: string,
   ownerKey?: string | null,
 ): boolean {
-  if (entitlement.premium || entitlement.oneShotSessionIds.includes(sessionId)) {
+  if (entitlement.premium || entitlement.vip || entitlement.oneShotSessionIds.includes(sessionId)) {
     return true;
   }
   if (!ownerKey) return false;

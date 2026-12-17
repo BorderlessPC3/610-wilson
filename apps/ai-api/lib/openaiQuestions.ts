@@ -24,13 +24,95 @@ export type PrivateQ = {
 
 export type PublicQ = Omit<PrivateQ, "correctOptionId" | "explanation">;
 
+/** Chave estável para detectar pergunta repetida (mesmo enunciado / quase igual). */
+export function questionFingerprint(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function significantTokens(text: string): Set<string> {
+  const stop = new Set([
+    "a",
+    "o",
+    "os",
+    "as",
+    "um",
+    "uma",
+    "de",
+    "da",
+    "do",
+    "das",
+    "dos",
+    "e",
+    "em",
+    "no",
+    "na",
+    "nos",
+    "nas",
+    "por",
+    "para",
+    "com",
+    "que",
+    "qual",
+    "quais",
+    "quem",
+    "foi",
+    "sao",
+    "ser",
+    "seu",
+    "sua",
+    "seus",
+    "suas",
+  ]);
+  return new Set(
+    questionFingerprint(text)
+      .split(" ")
+      .filter((t) => t.length > 2 && !stop.has(t)),
+  );
+}
+
+/** Similaridade Jaccard em tokens (pega paráfrases tipo "Copa 2014" repetida). */
+export function questionSimilarity(a: string, b: string): number {
+  const ta = significantTokens(a);
+  const tb = significantTokens(b);
+  if (!ta.size || !tb.size) return 0;
+  let inter = 0;
+  for (const t of ta) if (tb.has(t)) inter += 1;
+  const union = ta.size + tb.size - inter;
+  return union ? inter / union : 0;
+}
+
+/** Remove duplicatas exatas e quase iguais (mantém a primeira). */
+export function dedupeQuestions(list: PrivateQ[], similarityThreshold = 0.55): PrivateQ[] {
+  const out: PrivateQ[] = [];
+  for (const q of list) {
+    const key = questionFingerprint(q.question);
+    if (!key) continue;
+    const isDup = out.some(
+      (prev) =>
+        questionFingerprint(prev.question) === key ||
+        questionSimilarity(prev.question, q.question) >= similarityThreshold,
+    );
+    if (isDup) continue;
+    out.push(q);
+  }
+  return out;
+}
+
 function normalizeBatch(raw: unknown, categoryId: string, isBonus: boolean): PrivateQ[] {
   const list = Array.isArray(raw) ? raw : (raw as { questions?: unknown[] })?.questions;
   if (!Array.isArray(list)) throw new Error("OpenAI response missing questions array");
 
-  return list.map((item, index) => {
+  const mapped: PrivateQ[] = [];
+  list.forEach((item, index) => {
     const q = item as Record<string, unknown>;
     const question = String(q.question ?? "").trim();
+    if (question.length < 8) return;
     const difficulty = (["easy", "medium", "hard"].includes(String(q.difficulty))
       ? String(q.difficulty)
       : "medium") as PrivateQ["difficulty"];
@@ -44,8 +126,7 @@ function normalizeBatch(raw: unknown, categoryId: string, isBonus: boolean): Pri
     if (!options.some((o) => o.id === correctOptionId)) correctOptionId = "a";
     const explanation =
       String(q.explanation ?? "").trim() || "Explicação pendente de revisão editorial.";
-    if (question.length < 8) throw new Error(`Pergunta inválida no índice ${index}`);
-    return {
+    mapped.push({
       id: `ai_${categoryId}_${randomUUID().slice(0, 8)}_${index}`,
       categoryId,
       language: "pt-BR" as const,
@@ -55,14 +136,18 @@ function normalizeBatch(raw: unknown, categoryId: string, isBonus: boolean): Pri
       correctOptionId,
       explanation,
       isBonus,
-    };
+    });
   });
+  if (!mapped.length) throw new Error("OpenAI não retornou perguntas válidas");
+  return dedupeQuestions(mapped);
 }
 
 export async function generatePrivateQuestions(input: {
   categoryId: string;
   count: number;
   isBonus?: boolean;
+  /** Enunciados já usados nesta sessão (não repetir). */
+  avoidQuestions?: string[];
 }): Promise<PrivateQ[]> {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) throw new Error("OPENAI_API_KEY missing");
@@ -71,18 +156,31 @@ export async function generatePrivateQuestions(input: {
   const label = CATEGORY_LABELS[input.categoryId] ?? input.categoryId;
   const model = process.env.OPENAI_MODEL || "gpt-4.1-mini";
   const isBonus = Boolean(input.isBonus);
+  const avoid = (input.avoidQuestions ?? [])
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .slice(0, 24);
 
   const system = [
     "Você é um editor de quizzes intelectuais em português do Brasil.",
     "Gere perguntas objetivas de múltipla escolha com 4 alternativas (a,b,c,d).",
     "Uma única alternativa correta. Evite ambiguidades e pegadinhas ruins.",
+    "OBRIGATÓRIO: cada pergunta deve ser única — temas, fatos e enunciados diferentes entre si.",
+    "Não reformule a mesma pergunta. Não repita o mesmo fato histórico/esportivo com palavras diferentes.",
     "Responda APENAS JSON válido no formato:",
     '{"questions":[{"difficulty":"easy|medium|hard","question":"...","options":[{"id":"a","text":"..."},{"id":"b","text":"..."},{"id":"c","text":"..."},{"id":"d","text":"..."}],"correctOptionId":"a|b|c|d","explanation":"..."}]}',
   ].join(" ");
 
+  const avoidBlock =
+    avoid.length > 0
+      ? ` NÃO repita nem parafraseie nenhuma destas perguntas já usadas:\n${avoid
+          .map((t, i) => `${i + 1}. ${t}`)
+          .join("\n")}`
+      : "";
+
   const user = isBonus
-    ? `Gere ${count} perguntas bônus de ${label} (categoryId=${input.categoryId}), nível médio-difícil, em pt-BR. Escopo do produto: apenas Esporte, Política, Matemática, Geografia e História.`
-    : `Gere ${count} perguntas inéditas de ${label} (categoryId=${input.categoryId}), nível misto. Escopo do produto: apenas Esporte, Política, Matemática, Geografia e História.`;
+    ? `Gere ${count} perguntas bônus ÚNICAS de ${label} (categoryId=${input.categoryId}), nível médio-difícil, em pt-BR. Cada item deve ser claramente de ${label}, com fatos/temas diferentes.${avoidBlock}`
+    : `Gere ${count} perguntas inéditas e ÚNICAS estritamente de ${label} (categoryId=${input.categoryId}), nível misto. Todas devem ser sobre ${label} (não misture outras matérias). Assuntos e fatos distintos entre si.${avoidBlock}`;
 
   const resp = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
@@ -92,7 +190,7 @@ export async function generatePrivateQuestions(input: {
     },
     body: JSON.stringify({
       model,
-      temperature: 0.7,
+      temperature: 0.95,
       response_format: { type: "json_object" },
       messages: [
         { role: "system", content: system },
@@ -111,7 +209,16 @@ export async function generatePrivateQuestions(input: {
   };
   const content = data.choices?.[0]?.message?.content;
   if (!content) throw new Error("OpenAI empty content");
-  return normalizeBatch(JSON.parse(content), input.categoryId, isBonus);
+  const batch = normalizeBatch(JSON.parse(content), input.categoryId, isBonus);
+  if (avoid.length === 0) return batch;
+  return batch.filter(
+    (q) =>
+      !avoid.some(
+        (prev) =>
+          questionFingerprint(prev) === questionFingerprint(q.question) ||
+          questionSimilarity(prev, q.question) >= 0.55,
+      ),
+  );
 }
 
 export function toPublic(q: PrivateQ): PublicQ {

@@ -15,6 +15,7 @@ export function RegisterPage() {
   const [params] = useSearchParams();
   const next = params.get("next");
   const [name, setName] = useState("");
+  const [city, setCity] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -23,7 +24,7 @@ export function RegisterPage() {
     e.preventDefault();
     setError("");
     try {
-      await register(email, password, name);
+      await register(email, password, name, city);
       const uid = auth.currentUser?.uid;
       if (uid) claimGuestOneShots(uid);
       const pending = peekPendingUnlockSession();
@@ -59,6 +60,10 @@ export function RegisterPage() {
           <label>
             Nome
             <input required value={name} onChange={(e) => setName(e.target.value)} className="qi-field" />
+          </label>
+          <label>
+            Cidade
+            <input required value={city} onChange={(e) => setCity(e.target.value)} className="qi-field" />
           </label>
           <label>
             E-mail

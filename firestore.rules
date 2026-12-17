@@ -28,10 +28,13 @@ service cloud.firestore {
     match /users/{uid} {
       allow read: if isOwner(uid) || isAdmin();
       allow create: if isOwner(uid)
-        && request.resource.data.keys().hasOnly(['email', 'displayName', 'createdAt', 'role'])
-        && request.resource.data.role == 'user';
+        && request.resource.data.keys().hasOnly(['email', 'displayName', 'city', 'createdAt', 'role'])
+        && request.resource.data.role == 'user'
+        && request.resource.data.city is string
+        && request.resource.data.city.size() > 1;
       allow update: if isOwner(uid)
-        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']);
+        && !request.resource.data.diff(resource.data).affectedKeys()
+            .hasAny(['role', 'vipAccepted', 'vipDeclined', 'vipBalanceReais', 'asaasCustomerId']);
     }
 
     match /categories/{id} {
@@ -89,6 +92,11 @@ service cloud.firestore {
     }
 
     match /orders/{id} {
+      allow read: if signedIn() && resource.data.userId == request.auth.uid;
+      allow write: if false;
+    }
+
+    match /withdrawals/{id} {
       allow read: if signedIn() && resource.data.userId == request.auth.uid;
       allow write: if false;
     }

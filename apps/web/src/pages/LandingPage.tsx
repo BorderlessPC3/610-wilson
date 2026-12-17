@@ -16,7 +16,7 @@ function fakeStats(seed: string) {
 }
 
 export function LandingPage() {
-  const startTo = "/quiz/setup?category=history";
+  const startTo = "/quiz/setup?category=all";
 
   return (
     <Page>
@@ -31,23 +31,15 @@ export function LandingPage() {
           {brand.name}
         </h1>
         <p className="qi-serif" style={{ fontSize: "clamp(1.25rem, 2.5vw, 1.55rem)", maxWidth: 560, color: "rgba(255,255,255,0.92)" }}>
-          {brand.tagline}. Cinco universos: esporte, política, matemática, geografia e história.
+          {brand.tagline}. Um tema ou todos juntos: esporte, política, matemática, geografia e história.
         </p>
         <p style={{ color: "rgba(255,255,255,0.72)", marginBottom: 20 }}>
-          Jogue sem conta · relatório opcional R$&nbsp;19,90 · 5 categorias
+          12 perguntas · 13 segundos cada · todos os temas ou um só
         </p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", position: "relative", zIndex: 1 }}>
           <Link to={startTo}>
             <Button variant="coral" style={{ minWidth: 190, fontSize: "1.05rem" }}>
               ▶ Jogar agora
-            </Button>
-          </Link>
-          <Link to="/como-funciona">
-            <Button
-              variant="ghost"
-              style={{ borderColor: "rgba(255,255,255,0.45)", color: "#fff", background: "rgba(0,0,0,0.25)" }}
-            >
-              Como funciona
             </Button>
           </Link>
         </div>

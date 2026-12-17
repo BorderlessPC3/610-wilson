@@ -2,6 +2,7 @@ import { FormEvent, useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { brand } from "@qi/config";
 import { useAuth } from "../services/auth";
+import { useVipAccess } from "../services/vipAccess";
 import { Button, DemoBanner } from "./ui";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -11,6 +12,7 @@ function navClass({ isActive }: { isActive: boolean }) {
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const { user, logout, entitlement, isAdmin } = useAuth();
+  const { accepted: vipAccepted } = useVipAccess();
   const [q, setQ] = useState("");
   const nav = useNavigate();
 
@@ -58,15 +60,17 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </form>
 
           <nav className="qi-nav" aria-label="Principal">
-            <NavLink to="/como-funciona" className={navClass}>
-              Como funciona
-            </NavLink>
             <NavLink to="/categorias" className={navClass}>
               Categorias
             </NavLink>
-            <NavLink to="/planos" className={navClass}>
-              Planos
+            <NavLink to="/vip" className={navClass}>
+              <span className={vipAccepted ? "qi-vip-nav is-live" : "qi-vip-nav"}>Área VIP</span>
             </NavLink>
+            {user && vipAccepted ? (
+              <NavLink to="/vip/credito" className={navClass}>
+                Meu crédito
+              </NavLink>
+            ) : null}
             <ThemeToggle />
             {user ? (
               <>

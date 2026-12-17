@@ -429,6 +429,214 @@ textarea {
   border-color: var(--qi-border-strong);
 }
 
+.qi-timer {
+  min-width: 52px;
+  text-align: center;
+  font-family: var(--qi-font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #04120f;
+  background: var(--qi-accent);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+}
+
+.qi-timer.is-urgent {
+  background: #e5202e;
+  color: #fff;
+  animation: qi-timer-beat 0.5s ease-in-out infinite;
+}
+
+@keyframes qi-timer-beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.22); }
+}
+
+/* Últimos segundos: a borda da tela pisca em vermelho para dar pressão. */
+.qi-urgent-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  box-shadow: inset 0 0 90px 22px rgba(229, 32, 46, 0.75);
+  background: rgba(229, 32, 46, 0.1);
+  animation: qi-urgent-flash 0.5s ease-in-out infinite;
+}
+
+@keyframes qi-urgent-flash {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+.qi-quiz-hint {
+  color: var(--qi-muted);
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.qi-quiz-body {
+  padding: 1.35rem 1.25rem 1.5rem;
+}
+
+.qi-quiz-question {
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  margin: 0 0 18px;
+}
+
+.qi-quiz-options {
+  display: grid;
+  gap: 10px;
+}
+
+.qi-quiz-actions {
+  margin-top: 18px;
+}
+
+/* Celular: timer, pergunta, alternativas e Confirmar cabem sem rolar. */
+@media (max-width: 640px) {
+  .qi-quiz-page {
+    padding: 0.4rem 0 0.8rem !important;
+  }
+
+  .qi-quiz-stage {
+    width: calc(100% - 0.75rem);
+    margin: 0.25rem auto 0.5rem;
+    border-radius: 16px;
+    overflow: visible;
+  }
+
+  .qi-quiz-progress {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 0.55rem 0.8rem;
+    gap: 0.6rem;
+    font-size: 0.85rem;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .qi-timer {
+    min-width: 46px;
+    font-size: 1.05rem;
+  }
+
+  .qi-quiz-hint {
+    display: none;
+  }
+
+  .qi-quiz-body {
+    padding: 0.8rem 0.8rem 0.4rem;
+  }
+
+  .qi-quiz-question {
+    font-size: 1.12rem;
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+
+  .qi-quiz-options {
+    gap: 7px;
+  }
+
+  .qi-option {
+    min-height: 44px;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.25;
+    border-radius: 12px;
+  }
+
+  .qi-quiz-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    margin: 10px -0.8rem 0;
+    padding: 0.6rem 0.8rem calc(0.6rem + env(safe-area-inset-bottom));
+    background: var(--qi-surface);
+    border-top: 1px solid var(--qi-border);
+    border-radius: 0 0 16px 16px;
+  }
+}
+
+.qi-vip-cats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 0.75rem 0 1rem;
+}
+
+.qi-vip-cat {
+  min-height: 56px;
+  padding: 0.7rem 0.8rem;
+  border-radius: 14px;
+  border: 1.5px solid var(--qi-border);
+  background: var(--qi-bg-elevated);
+  color: var(--qi-ink);
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.qi-vip-cat.is-active {
+  border-color: var(--qi-accent);
+  background: var(--qi-accent-soft);
+}
+
+.qi-vip-balance {
+  margin: 0.5rem 0 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 224, 138, 0.7);
+  background: linear-gradient(120deg, rgba(255, 224, 138, 0.22), rgba(46, 230, 197, 0.16));
+}
+
+.qi-vip-balance strong {
+  display: block;
+  font-size: 1.8rem;
+}
+
+.qi-withdraw-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.qi-withdraw-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--qi-border);
+  font-size: 0.92rem;
+}
+
+.qi-feedback-banner {
+  border-radius: calc(var(--qi-radius) + 4px);
+  padding: 1.4rem 1.35rem 1.5rem;
+  margin-bottom: 1rem;
+  background:
+    linear-gradient(135deg, rgba(46, 230, 197, 0.28), rgba(255, 106, 69, 0.22)),
+    var(--qi-surface);
+  border: 1px solid rgba(46, 230, 197, 0.45);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
+}
+
+.qi-feedback-label {
+  display: inline-block;
+  margin: 0 0 0.45rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--qi-coral);
+  color: #1a0b07;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
 .qi-option.is-active {
   border-color: var(--qi-accent);
   background: var(--qi-accent-soft);
@@ -553,6 +761,27 @@ textarea {
   padding: 1.25rem 1.35rem 1.5rem;
 }
 
+.qi-amount-field {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  color: var(--qi-muted);
+}
+
+.qi-amount-field input,
+.qi-amount-field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--qi-radius-sm);
+  border: 1px solid var(--qi-border-strong);
+  background: var(--qi-surface-2);
+  color: var(--qi-ink);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
 .qi-unlock-dots {
   display: flex;
   gap: 0.4rem;
@@ -573,6 +802,71 @@ textarea {
 .qi-unlock-dots button.is-active {
   width: 22px;
   background: var(--qi-accent);
+}
+
+.qi-vip-nav {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--qi-border-strong);
+}
+
+.qi-vip-nav.is-live {
+  color: #04120f;
+  font-weight: 700;
+  border: none;
+  background: linear-gradient(120deg, #ffe08a, #2ee6c5 45%, #fff 80%);
+  box-shadow: 0 0 18px rgba(46, 230, 197, 0.65);
+  animation: qi-vip-shine 1.6s linear infinite;
+}
+
+@keyframes qi-vip-shine {
+  0% { filter: brightness(1); }
+  50% { filter: brightness(1.25); }
+  100% { filter: brightness(1); }
+}
+
+.qi-vip-modal {
+  width: min(520px, calc(100% - 2rem));
+  margin: auto;
+  padding: 1.6rem 1.4rem 1.3rem;
+  border-radius: 24px;
+  background:
+    radial-gradient(420px 180px at 20% 0%, rgba(255, 224, 138, 0.35), transparent 60%),
+    radial-gradient(380px 200px at 100% 20%, rgba(46, 230, 197, 0.28), transparent 55%),
+    var(--qi-surface);
+  border: 1px solid rgba(255, 224, 138, 0.7);
+  box-shadow: 0 0 40px rgba(46, 230, 197, 0.35);
+  text-align: center;
+}
+
+.qi-vip-kicker {
+  margin: 0 0 0.4rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--qi-accent);
+}
+
+.qi-vip-lead {
+  font-size: 1.2rem;
+}
+
+.qi-vip-rules {
+  font-size: 0.92rem;
+  color: var(--qi-muted);
+}
+
+.qi-vip-actions {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.qi-vip-table {
+  margin: 0 0 1rem;
+  padding-left: 1.1rem;
 }
 
 .qi-text-btn {

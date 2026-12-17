@@ -87,7 +87,7 @@ export function DemoBanner() {
         color: "var(--qi-ink)",
       }}
     >
-      Ambiente de demonstração · pagamentos simulados · geração por IA ainda em desenvolvimento
+      Ambiente de demonstração · Pix Asaas em produção · geração por IA ativa
     </div>
   );
 }
@@ -97,8 +97,8 @@ export function AiDevNotice() {
     <Card style={{ borderColor: "var(--qi-border-strong)" }}>
       <strong style={{ color: "var(--qi-ink)" }}>IA de perguntas</strong>
       <p style={{ marginTop: 8, marginBottom: 0 }}>
-        A geração por OpenAI está configurada no backend (lotes em draft com revisão editorial). O
-        no start do quiz a API gera as perguntas na hora (com fallback editorial das 5 categorias).
+        As perguntas do quiz são geradas na hora pela IA (OpenAI nas Cloud Functions do Firebase). Se
+        a geração falhar, o quiz não inicia: não usamos perguntas de demonstração.
       </p>
     </Card>
   );
@@ -108,14 +108,16 @@ export function Page({
   title,
   children,
   narrow,
+  className,
 }: {
   title?: string;
   children: React.ReactNode;
   narrow?: boolean;
+  className?: string;
 }) {
   return (
     <main
-      className="qi-container"
+      className={`qi-container${className ? ` ${className}` : ""}`}
       style={{
         width: narrow ? "min(760px, calc(100% - 2rem))" : undefined,
         padding: "1.5rem 0 3rem",
